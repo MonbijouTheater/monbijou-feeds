@@ -1,21 +1,7 @@
 {
-  "generated": "2026-11-29T21:40:54.006762+01:00",
+  "generated": "2026-11-30T09:40:08.990061+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "0cfc289895c2be1b@monbijou-feeds",
-      "start": "2026-11-30T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-724247124",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
     {
       "uid": "354d993eba9f7372@monbijou-feeds",
       "start": "2026-11-30T11:00:00+01:00",
@@ -442,9 +428,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-581466173",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1576,9 +1562,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/321187667",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1677,6 +1663,20 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
+      "english": false,
+      "audience": "schule",
+      "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
+      "uid": "e6170d745c93fc5a@monbijou-feeds",
+      "start": "2026-12-14T09:30:00+01:00",
+      "title": "Märchen für Kinder",
+      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/22792789",
+      "info_url": "",
+      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -2097,20 +2097,6 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "a90976296accc929@monbijou-feeds",
-      "start": "2026-12-18T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/576123468",
-      "info_url": "",
-      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -5145,7 +5131,7 @@
     {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-11-30T09:30:00+01:00",
+      "first": "2026-11-30T11:00:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -5157,14 +5143,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-724247124",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/526936690",
       "dates": [
-        {
-          "start": "2026-11-30T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-11-30T11:00:00+01:00",
           "sold_out": false,
@@ -5316,6 +5296,12 @@
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
         {
+          "start": "2026-12-14T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
           "start": "2026-12-15T09:30:00+01:00",
           "sold_out": true,
           "title": "Märchen für Kinder",
@@ -5368,12 +5354,6 @@
           "sold_out": true,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-18T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
         {
           "start": "2026-12-18T11:00:00+01:00",
@@ -5695,7 +5675,7 @@
         },
         {
           "start": "2026-12-04T21:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Nur für Erwachsene"
         },
@@ -7116,7 +7096,7 @@
         },
         {
           "start": "2026-12-13T15:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
