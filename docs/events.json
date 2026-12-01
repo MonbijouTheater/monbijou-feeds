@@ -1,21 +1,7 @@
 {
-  "generated": "2026-11-30T09:40:08.990061+01:00",
+  "generated": "2026-12-01T03:31:47.997121+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "354d993eba9f7372@monbijou-feeds",
-      "start": "2026-11-30T11:00:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/526936690",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
     {
       "uid": "9f40dd9e3efcf0fe@monbijou-feeds",
       "start": "2026-12-01T09:30:00+01:00",
@@ -386,9 +372,9 @@
       "title": "Von dem Machandelbaum & Der Froschkönig",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/228710082",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -938,6 +924,20 @@
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
+      "uid": "ffc57871e8eb01b4@monbijou-feeds",
+      "start": "2026-12-09T14:00:00+01:00",
+      "title": "Fischer un sin Fru & Der gestiefelte Kater",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1876530881",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -2150,9 +2150,9 @@
       "title": "Frau Holle & Brüderchen und Schwesterchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1808841045",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2430,9 +2430,9 @@
       "title": "Der gestiefelte Kater & Hänsel und Gretel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1770656249",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -3200,9 +3200,9 @@
       "title": "Rumpelstilzchen & Ayşenbrödel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-658967266",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -5131,7 +5131,7 @@
     {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-11-30T11:00:00+01:00",
+      "first": "2026-12-01T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -5143,14 +5143,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/526936690",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1990016351",
       "dates": [
-        {
-          "start": "2026-11-30T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-12-01T09:30:00+01:00",
           "sold_out": false,
@@ -5657,7 +5651,7 @@
         },
         {
           "start": "2026-12-04T17:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Von dem Machandelbaum & Der Froschkönig",
           "subtitle": "Nur für Erwachsene"
         },
@@ -6077,7 +6071,7 @@
         },
         {
           "start": "2026-12-18T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Frau Holle & Brüderchen und Schwesterchen",
           "subtitle": "Nur für Erwachsene"
         },
@@ -6335,7 +6329,7 @@
         },
         {
           "start": "2026-12-26T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rumpelstilzchen & Ayşenbrödel",
           "subtitle": "Nur für Erwachsene"
         },
@@ -7041,6 +7035,12 @@
           "subtitle": "Für Kinder und Familien"
         },
         {
+          "start": "2026-12-09T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Der gestiefelte Kater",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
           "start": "2026-12-10T16:00:00+01:00",
           "sold_out": false,
           "title": "Schneewittchen für Kinder & Hase und Igel",
@@ -7162,7 +7162,7 @@
         },
         {
           "start": "2026-12-20T16:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Der gestiefelte Kater & Hänsel und Gretel",
           "subtitle": "Für Kinder und Familien"
         },
