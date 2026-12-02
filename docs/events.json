@@ -1,63 +1,7 @@
 {
-  "generated": "2026-12-01T03:31:47.997121+01:00",
+  "generated": "2026-12-02T03:59:25.219140+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "9f40dd9e3efcf0fe@monbijou-feeds",
-      "start": "2026-12-01T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1990016351",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "4434d2b3c5131f82@monbijou-feeds",
-      "start": "2026-12-01T17:00:00+01:00",
-      "title": "Ayşenbrödel & Brüderchen und Schwesterchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/546788844",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "1f15c35253916113@monbijou-feeds",
-      "start": "2026-12-01T19:00:00+01:00",
-      "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1131765798",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "841001e097479399@monbijou-feeds",
-      "start": "2026-12-01T19:30:00+01:00",
-      "title": "Hänsel und Gretel & Fischer un sin Fru",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-857237370",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "d857a45cbb999f59@monbijou-feeds",
       "start": "2026-12-02T09:30:00+01:00",
@@ -129,9 +73,9 @@
       "description": ""
     },
     {
-      "uid": "3cb71e30f4f6765e@monbijou-feeds",
+      "uid": "6d6db583d64b00c8@monbijou-feeds",
       "start": "2026-12-02T17:30:00+01:00",
-      "title": "Frau Holle & Hans im Glück",
+      "title": "Frau Holle & Fischer un sin Fru",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/",
@@ -157,14 +101,14 @@
       "description": ""
     },
     {
-      "uid": "c58f309fe4aa33d0@monbijou-feeds",
+      "uid": "fa8f3f06df767d00@monbijou-feeds",
       "start": "2026-12-02T19:30:00+01:00",
-      "title": "Hans im Glück & Frau Holle",
+      "title": "Fischer un sin Fru & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-991366293",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -241,9 +185,9 @@
       "description": ""
     },
     {
-      "uid": "b2666da39c21c8c8@monbijou-feeds",
+      "uid": "3ae2da6516214ab3@monbijou-feeds",
       "start": "2026-12-03T17:30:00+01:00",
-      "title": "Hänsel und Gretel & Hans im Glück",
+      "title": "Hänsel und Gretel & Kaiser Trojan hat Ziegenohren",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/",
@@ -269,9 +213,9 @@
       "description": ""
     },
     {
-      "uid": "b65e8ebced1895d0@monbijou-feeds",
+      "uid": "96d8ebcd1980dac1@monbijou-feeds",
       "start": "2026-12-03T19:30:00+01:00",
-      "title": "Hans im Glück & Frau Holle",
+      "title": "Kaiser Trojan hat Ziegenohren & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/590552818",
@@ -526,9 +470,9 @@
       "title": "Tapfere Schneiderlein & Brüderchen und Schwesterchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-2105399038",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -899,20 +843,6 @@
       "description": ""
     },
     {
-      "uid": "a400182f340f6263@monbijou-feeds",
-      "start": "2026-12-09T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-616709035",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
       "uid": "1fd0d1b2048ce3b5@monbijou-feeds",
       "start": "2026-12-09T11:00:00+01:00",
       "title": "Märchen für Kinder",
@@ -1268,9 +1198,9 @@
       "title": "Hänsel und Gretel & Der Froschkönig",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1463232734",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1534,9 +1464,9 @@
       "title": "Hase und Igel & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1914753329",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1898,9 +1828,9 @@
       "title": "Brüderchen und Schwesterchen & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/925469448",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2097,6 +2027,20 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
+      "english": false,
+      "audience": "schule",
+      "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
+      "uid": "a90976296accc929@monbijou-feeds",
+      "start": "2026-12-18T09:30:00+01:00",
+      "title": "Märchen für Kinder",
+      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/576123468",
+      "info_url": "",
+      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -2565,20 +2509,6 @@
       "description": ""
     },
     {
-      "uid": "d86f935ce588de6a@monbijou-feeds",
-      "start": "2026-12-21T11:00:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1649110621",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
       "uid": "b66bd5e5951ce8cf@monbijou-feeds",
       "start": "2026-12-21T13:30:00+01:00",
       "title": "Rotkäppchen & Hase und Igel",
@@ -2920,9 +2850,9 @@
       "title": "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/378645549",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -3172,9 +3102,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1964970249",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -5131,7 +5061,7 @@
     {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-12-01T09:30:00+01:00",
+      "first": "2026-12-02T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -5143,14 +5073,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1990016351",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/676700561",
       "dates": [
-        {
-          "start": "2026-12-01T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
         {
           "start": "2026-12-02T09:30:00+01:00",
           "sold_out": false,
@@ -5219,12 +5143,6 @@
         },
         {
           "start": "2026-12-08T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-09T09:30:00+01:00",
           "sold_out": false,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
@@ -5350,6 +5268,12 @@
           "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
         },
         {
+          "start": "2026-12-18T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
           "start": "2026-12-18T11:00:00+01:00",
           "sold_out": false,
           "title": "Märchen für Kinder",
@@ -5372,12 +5296,6 @@
           "sold_out": true,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-21T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
         {
           "start": "2026-12-22T09:30:00+01:00",
@@ -5448,9 +5366,446 @@
       ]
     },
     {
+      "title": "Märchen für Kinder & Familien",
+      "guid": "3121280d99efaf0a",
+      "first": "2026-12-02T16:00:00+01:00",
+      "subtitles": [
+        "Für Kinder und Familien"
+      ],
+      "venues": [
+        "Jacobhütte",
+        "Wilhelmhütte"
+      ],
+      "english": false,
+      "description": "",
+      "titles": [
+        "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
+        "Der gestiefelte Kater & Fischer un sin Fru",
+        "Der gestiefelte Kater & Hase und Igel",
+        "Der gestiefelte Kater & Hänsel und Gretel",
+        "Die Schneekönigin & Frau Holle für Kinder",
+        "Fischer un sin Frau & Frau Holle für Kinder",
+        "Fischer un sin Frau & Schneewittchen für Kinder",
+        "Fischer un sin Fru & Der gestiefelte Kater",
+        "Fischer un sin Fru & Hase und Igel",
+        "Fischer un sin Fru & Hänsel und Gretel",
+        "Frau Holle für Kinder & Der Schneekönigen",
+        "Frau Holle für Kinder & Die Schneekönigen",
+        "Frau Holle für Kinder & Fischer un sin Fru",
+        "Frau Holle für Kinder & Hase und Igel",
+        "Hase und Igel & Der Wolf und die 7 Geißlein",
+        "Hase und Igel & Der gestiefelte Kater",
+        "Hase und Igel & Rotkäppchen",
+        "Hase und Igel & Tapfere Schneiderlein",
+        "Rotkäppchen & Der Wolf und die 7 Geißlein",
+        "Rotkäppchen & Hase und Igel",
+        "Rotkäppchen & Schneewittchen für Kinder",
+        "Rotkäppchen & Tapfere Schneiderlein",
+        "Schneewittchen für Kinder & Hase und Igel",
+        "Schneewittchen für Kinder & Tapfere Schneiderlein",
+        "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
+        "Tapfere Schneiderlein & Hase und Igel",
+        "Tapfere Schneiderlein & Rotkäppchen",
+        "Tapfere Schneiderlein & Schneewittchen für Kinder"
+      ],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1139641605",
+      "dates": [
+        {
+          "start": "2026-12-02T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-04T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-05T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-05T14:00:00+01:00",
+          "sold_out": true,
+          "title": "Fischer un sin Frau & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-05T15:30:00+01:00",
+          "sold_out": true,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-06T13:30:00+01:00",
+          "sold_out": true,
+          "title": "Rotkäppchen & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-06T14:00:00+01:00",
+          "sold_out": true,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-06T15:30:00+01:00",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-08T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-09T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Der gestiefelte Kater",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-10T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-11T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-12T11:00:00+01:00",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-12T13:30:00+01:00",
+          "sold_out": true,
+          "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-12T14:00:00+01:00",
+          "sold_out": true,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-12T15:30:00+01:00",
+          "sold_out": true,
+          "title": "Schneewittchen für Kinder & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-12T16:00:00+01:00",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-12T17:00:00+01:00",
+          "sold_out": true,
+          "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-13T13:30:00+01:00",
+          "sold_out": true,
+          "title": "Hase und Igel & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-13T15:30:00+01:00",
+          "sold_out": true,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-13T16:00:00+01:00",
+          "sold_out": true,
+          "title": "Der gestiefelte Kater & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-15T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-16T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-17T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-18T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-19T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Der gestiefelte Kater & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-19T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-20T11:00:00+01:00",
+          "sold_out": true,
+          "title": "Fischer un sin Frau & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-20T13:30:00+01:00",
+          "sold_out": true,
+          "title": "Tapfere Schneiderlein & Rotkäppchen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-20T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Fischer un sin Fru",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-20T16:00:00+01:00",
+          "sold_out": true,
+          "title": "Der gestiefelte Kater & Hänsel und Gretel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-21T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-21T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Der gestiefelte Kater",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-21T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Rotkäppchen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-21T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Der gestiefelte Kater & Hänsel und Gretel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-22T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-22T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-22T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-22T16:00:00+01:00",
+          "sold_out": true,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-23T14:00:00+01:00",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-23T15:30:00+01:00",
+          "sold_out": true,
+          "title": "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-23T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Der gestiefelte Kater & Fischer un sin Fru",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-25T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Der gestiefelte Kater",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-25T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-25T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Der gestiefelte Kater & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-26T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-26T15:30:00+01:00",
+          "sold_out": true,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-26T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Hänsel und Gretel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T14:00:00+01:00",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Der Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Tapfere Schneiderlein & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T16:00:00+01:00",
+          "sold_out": true,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-28T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": ""
+        },
+        {
+          "start": "2026-12-29T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Hänsel und Gretel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-30T16:00:00+01:00",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Der Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-31T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-02T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Der gestiefelte Kater & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-03T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Tapfere Schneiderlein & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-03T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-09T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Der gestiefelte Kater & Fischer un sin Fru",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-09T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-10T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Der gestiefelte Kater",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-10T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Hänsel und Gretel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-15T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-16T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        }
+      ]
+    },
+    {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-01T17:00:00+01:00",
+      "first": "2026-12-02T17:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -5462,7 +5817,6 @@
       "english": false,
       "description": "",
       "titles": [
-        "Ayşenbrödel & Brüderchen und Schwesterchen",
         "Ayşenbrödel & Rotkäppchen",
         "Ayşenbrödel & Rumpelstilzchen",
         "Ayşenbrödel & Tapfere Schneiderlein",
@@ -5491,6 +5845,7 @@
         "Fischer un sin Frau & Der Froschkönig",
         "Fischer un sin Frau & Frau Holle",
         "Fischer un sin Fru & Der Froschkönig",
+        "Fischer un sin Fru & Frau Holle",
         "Fischer un sin Fru & Hans im Glück",
         "Fischer un sin Fru & Hänsel und Gretel",
         "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
@@ -5498,7 +5853,7 @@
         "Frau Holle & Brüderchen und Schwesterchen",
         "Frau Holle & Der Froschkönig",
         "Frau Holle & Die Bremer Stadtmusikanten",
-        "Frau Holle & Hans im Glück",
+        "Frau Holle & Fischer un sin Fru",
         "Frau Holle & Hänsel und Gretel",
         "Frau Holle & Rumpelstilzchen",
         "Frau Holle & Schneewittchen für Erwachsene",
@@ -5507,7 +5862,6 @@
         "Hans im Glück & Der Froschkönig",
         "Hans im Glück & Die Bremer Stadtmusikanten",
         "Hans im Glück & Fischer un sin Fru",
-        "Hans im Glück & Frau Holle",
         "Hans im Glück & Kaiser Trojan hat Ziegenohren",
         "Hans im Glück & Von dem Machandelboom",
         "Hänsel und Gretel & Der Froschkönig",
@@ -5519,6 +5873,7 @@
         "Kaiser Trojan hat Ziegenohren & Blaubart",
         "Kaiser Trojan hat Ziegenohren & Die Bremer Stadtmusikanten",
         "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
+        "Kaiser Trojan hat Ziegenohren & Frau Holle",
         "Kaiser Trojan hat Ziegenohren & Hans im Glück",
         "Kaiser Trojan hat Ziegenohren & Hänsel und GRetel",
         "Kaiser Trojan hat Ziegenohren & Von dem Machandelboom",
@@ -5551,26 +5906,8 @@
         "Von dem Machandelboom & Hänsel und Gretel",
         "Von dem Machandelboom & Kaiser Trojan hat Ziegenohren"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/546788844",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/323395577",
       "dates": [
-        {
-          "start": "2026-12-01T17:00:00+01:00",
-          "sold_out": false,
-          "title": "Ayşenbrödel & Brüderchen und Schwesterchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-01T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-01T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Hänsel und Gretel & Fischer un sin Fru",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-02T17:00:00+01:00",
           "sold_out": false,
@@ -5580,7 +5917,7 @@
         {
           "start": "2026-12-02T17:30:00+01:00",
           "sold_out": true,
-          "title": "Frau Holle & Hans im Glück",
+          "title": "Frau Holle & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5591,8 +5928,8 @@
         },
         {
           "start": "2026-12-02T19:30:00+01:00",
-          "sold_out": true,
-          "title": "Hans im Glück & Frau Holle",
+          "sold_out": false,
+          "title": "Fischer un sin Fru & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5616,7 +5953,7 @@
         {
           "start": "2026-12-03T17:30:00+01:00",
           "sold_out": true,
-          "title": "Hänsel und Gretel & Hans im Glück",
+          "title": "Hänsel und Gretel & Kaiser Trojan hat Ziegenohren",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5628,7 +5965,7 @@
         {
           "start": "2026-12-03T19:30:00+01:00",
           "sold_out": false,
-          "title": "Hans im Glück & Frau Holle",
+          "title": "Kaiser Trojan hat Ziegenohren & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5693,7 +6030,7 @@
         },
         {
           "start": "2026-12-05T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Tapfere Schneiderlein & Brüderchen und Schwesterchen",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5861,7 +6198,7 @@
         },
         {
           "start": "2026-12-11T16:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Hänsel und Gretel & Der Froschkönig",
           "subtitle": "Nur für Erwachsene"
         },
@@ -6005,7 +6342,7 @@
         },
         {
           "start": "2026-12-16T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Brüderchen und Schwesterchen & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -6932,443 +7269,6 @@
           "sold_out": false,
           "title": "Die Bremer Stadtmusikanten & Blaubart",
           "subtitle": "Nur für Erwachsene"
-        }
-      ]
-    },
-    {
-      "title": "Märchen für Kinder & Familien",
-      "guid": "3121280d99efaf0a",
-      "first": "2026-12-02T16:00:00+01:00",
-      "subtitles": [
-        "Für Kinder und Familien"
-      ],
-      "venues": [
-        "Jacobhütte",
-        "Wilhelmhütte"
-      ],
-      "english": false,
-      "description": "",
-      "titles": [
-        "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
-        "Der gestiefelte Kater & Fischer un sin Fru",
-        "Der gestiefelte Kater & Hase und Igel",
-        "Der gestiefelte Kater & Hänsel und Gretel",
-        "Die Schneekönigin & Frau Holle für Kinder",
-        "Fischer un sin Frau & Frau Holle für Kinder",
-        "Fischer un sin Frau & Schneewittchen für Kinder",
-        "Fischer un sin Fru & Der gestiefelte Kater",
-        "Fischer un sin Fru & Hase und Igel",
-        "Fischer un sin Fru & Hänsel und Gretel",
-        "Frau Holle für Kinder & Der Schneekönigen",
-        "Frau Holle für Kinder & Die Schneekönigen",
-        "Frau Holle für Kinder & Fischer un sin Fru",
-        "Frau Holle für Kinder & Hase und Igel",
-        "Hase und Igel & Der Wolf und die 7 Geißlein",
-        "Hase und Igel & Der gestiefelte Kater",
-        "Hase und Igel & Rotkäppchen",
-        "Hase und Igel & Tapfere Schneiderlein",
-        "Rotkäppchen & Der Wolf und die 7 Geißlein",
-        "Rotkäppchen & Hase und Igel",
-        "Rotkäppchen & Schneewittchen für Kinder",
-        "Rotkäppchen & Tapfere Schneiderlein",
-        "Schneewittchen für Kinder & Hase und Igel",
-        "Schneewittchen für Kinder & Tapfere Schneiderlein",
-        "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
-        "Tapfere Schneiderlein & Hase und Igel",
-        "Tapfere Schneiderlein & Rotkäppchen",
-        "Tapfere Schneiderlein & Schneewittchen für Kinder"
-      ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1139641605",
-      "dates": [
-        {
-          "start": "2026-12-02T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-04T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-05T13:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-05T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Fischer un sin Frau & Schneewittchen für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-05T15:30:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-06T13:30:00+01:00",
-          "sold_out": true,
-          "title": "Rotkäppchen & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-06T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-06T15:30:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-08T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-09T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Fischer un sin Fru & Der gestiefelte Kater",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-10T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-11T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Tapfere Schneiderlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T11:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T13:30:00+01:00",
-          "sold_out": true,
-          "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T15:30:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Kinder & Tapfere Schneiderlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T17:00:00+01:00",
-          "sold_out": true,
-          "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-13T13:30:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-13T15:30:00+01:00",
-          "sold_out": true,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-13T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Der gestiefelte Kater & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-15T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Schneewittchen für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-16T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-17T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-18T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-19T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Der gestiefelte Kater & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-19T13:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-20T11:00:00+01:00",
-          "sold_out": true,
-          "title": "Fischer un sin Frau & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-20T13:30:00+01:00",
-          "sold_out": true,
-          "title": "Tapfere Schneiderlein & Rotkäppchen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-20T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Frau Holle für Kinder & Fischer un sin Fru",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-20T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Der gestiefelte Kater & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-21T13:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-21T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Fischer un sin Fru & Der gestiefelte Kater",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-21T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Rotkäppchen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-21T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Der gestiefelte Kater & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-22T13:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-22T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-22T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Tapfere Schneiderlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-22T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-23T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-23T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-23T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Der gestiefelte Kater & Fischer un sin Fru",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-25T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Der gestiefelte Kater",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-25T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-25T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Der gestiefelte Kater & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-26T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-26T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-26T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Fischer un sin Fru & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-27T13:30:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Tapfere Schneiderlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-27T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Der Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-27T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Tapfere Schneiderlein & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-27T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-28T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": ""
-        },
-        {
-          "start": "2026-12-29T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Fischer un sin Fru & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-30T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Der Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-31T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-02T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Der gestiefelte Kater & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-03T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Tapfere Schneiderlein & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-03T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Tapfere Schneiderlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-09T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Der gestiefelte Kater & Fischer un sin Fru",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-09T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-10T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Hase und Igel & Der gestiefelte Kater",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-10T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Fischer un sin Fru & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-15T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2027-01-16T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Fischer un sin Fru & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
         }
       ]
     },
