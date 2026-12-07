@@ -1,35 +1,7 @@
 {
-  "generated": "2026-12-06T21:41:55.074784+01:00",
+  "generated": "2026-12-07T09:31:24.050527+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "e95efc3dd72c35fe@monbijou-feeds",
-      "start": "2026-12-07T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "e95efc3dd72c35fe@monbijou-feeds",
-      "start": "2026-12-07T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
     {
       "uid": "7e8126dbccc70907@monbijou-feeds",
       "start": "2026-12-07T19:00:00+01:00",
@@ -246,9 +218,9 @@
       "title": "Rotkäppchen & Tapfere Schneiderlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/717489526",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -526,9 +498,9 @@
       "title": "Hänsel und Gretel & Der Froschkönig",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1463232734",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1478,9 +1450,9 @@
       "title": "Schneewittchen für Erwachsene & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-61212600",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2514,9 +2486,9 @@
       "title": "Frau Holle & Die Bremer Stadtmusikanten",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-570314173",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -4457,9 +4429,81 @@
   ],
   "productions": [
     {
+      "title": "Knack den Fall !",
+      "guid": "22e79777b3712124",
+      "first": "2026-12-07T19:00:00+01:00",
+      "subtitles": [
+        "Zu Gast in den Märchenhütten",
+        "Zu Gast in den Märchenhütten um 19:30"
+      ],
+      "venues": [
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!",
+      "titles": [],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/217750084",
+      "dates": [
+        {
+          "start": "2026-12-07T19:00:00+01:00",
+          "sold_out": true,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2026-12-08T19:30:00+01:00",
+          "sold_out": true,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten um 19:30"
+        },
+        {
+          "start": "2026-12-14T19:00:00+01:00",
+          "sold_out": true,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-04T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-05T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-06T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-04T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-05T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-06T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        }
+      ]
+    },
+    {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-12-07T09:30:00+01:00",
+      "first": "2026-12-08T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -4473,18 +4517,6 @@
       "titles": [],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/519939808",
       "dates": [
-        {
-          "start": "2026-12-07T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-07T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-12-08T09:30:00+01:00",
           "sold_out": true,
@@ -4752,78 +4784,6 @@
       ]
     },
     {
-      "title": "Knack den Fall !",
-      "guid": "22e79777b3712124",
-      "first": "2026-12-07T19:00:00+01:00",
-      "subtitles": [
-        "Zu Gast in den Märchenhütten",
-        "Zu Gast in den Märchenhütten um 19:30"
-      ],
-      "venues": [
-        "Märchenhütten"
-      ],
-      "english": false,
-      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!",
-      "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/217750084",
-      "dates": [
-        {
-          "start": "2026-12-07T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2026-12-08T19:30:00+01:00",
-          "sold_out": true,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten um 19:30"
-        },
-        {
-          "start": "2026-12-14T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-04T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-05T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-06T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-04T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-05T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-06T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        }
-      ]
-    },
-    {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
       "first": "2026-12-08T15:30:00+01:00",
@@ -4961,7 +4921,7 @@
         },
         {
           "start": "2026-12-09T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Rotkäppchen & Tapfere Schneiderlein",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5027,7 +4987,7 @@
         },
         {
           "start": "2026-12-11T16:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Hänsel und Gretel & Der Froschkönig",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5261,7 +5221,7 @@
         },
         {
           "start": "2026-12-18T21:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Schneewittchen für Erwachsene & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5513,7 +5473,7 @@
         },
         {
           "start": "2026-12-26T19:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Frau Holle & Die Bremer Stadtmusikanten",
           "subtitle": "Nur für Erwachsene"
         },
