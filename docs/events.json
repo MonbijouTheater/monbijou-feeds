@@ -1,133 +1,7 @@
 {
-  "generated": "2026-12-08T03:16:15.748686+01:00",
+  "generated": "2026-12-08T19:44:31.968549+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "6cbb9b806cc67107@monbijou-feeds",
-      "start": "2026-12-08T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "6cbb9b806cc67107@monbijou-feeds",
-      "start": "2026-12-08T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "c42f203ba277fd93@monbijou-feeds",
-      "start": "2026-12-08T11:00:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/519939808",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "c0966d7120adc0a7@monbijou-feeds",
-      "start": "2026-12-08T15:30:00+01:00",
-      "title": "Frau Holle & Schneewittchen für Erwachsene",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/73015368",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "aed3965a4723be4d@monbijou-feeds",
-      "start": "2026-12-08T16:00:00+01:00",
-      "title": "Die Schneekönigin & Frau Holle für Kinder",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-684121415",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "859b3b398b98ff5c@monbijou-feeds",
-      "start": "2026-12-08T17:00:00+01:00",
-      "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "d0f3653dfceb0065@monbijou-feeds",
-      "start": "2026-12-08T17:30:00+01:00",
-      "title": "Der Froschkönig & Der wolf und die 7 Geißlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "acc22b673039eee9@monbijou-feeds",
-      "start": "2026-12-08T19:30:00+01:00",
-      "title": "Knack den Fall !",
-      "subtitle": "Zu Gast in den Märchenhütten um 19:30",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "https://monbijou.billeto.net/eventinfo/31587",
-      "sold_out": true,
-      "english": false,
-      "audience": "sonstige",
-      "series": "Knack den Fall !",
-      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!"
-    },
-    {
-      "uid": "a6d57b96f4219660@monbijou-feeds",
-      "start": "2026-12-08T19:30:00+01:00",
-      "title": "Der Froschkönig & Kaiser Trojan hat Ziegenohren",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-523288631",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "a400182f340f6263@monbijou-feeds",
       "start": "2026-12-09T09:30:00+01:00",
@@ -151,6 +25,20 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
+      "english": false,
+      "audience": "schule",
+      "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
+      "uid": "1fd0d1b2048ce3b5@monbijou-feeds",
+      "start": "2026-12-09T11:00:00+01:00",
+      "title": "Märchen für Kinder",
+      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/686112992",
+      "info_url": "",
+      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -204,9 +92,9 @@
       "title": "Rotkäppchen & Tapfere Schneiderlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/717489526",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -423,6 +311,20 @@
       "description": ""
     },
     {
+      "uid": "e056cfb71de7ccd9@monbijou-feeds",
+      "start": "2026-12-11T09:30:00+01:00",
+      "title": "Märchen für Kinder",
+      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://monbijou.billeto.net/",
+      "info_url": "",
+      "sold_out": true,
+      "english": false,
+      "audience": "schule",
+      "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
       "uid": "2740b1c919405cca@monbijou-feeds",
       "start": "2026-12-11T11:00:00+01:00",
       "title": "Märchen für Kinder",
@@ -577,20 +479,6 @@
       "description": ""
     },
     {
-      "uid": "3945a1ed8709349d@monbijou-feeds",
-      "start": "2026-12-12T11:00:00+01:00",
-      "title": "Schneewittchen für Kinder & Tapfere Schneiderlein",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1764497730",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
       "uid": "762a9b13b1eefd28@monbijou-feeds",
       "start": "2026-12-12T13:30:00+01:00",
       "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
@@ -652,9 +540,9 @@
       "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1324736826",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -680,9 +568,9 @@
       "title": "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-283128775",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1072,9 +960,9 @@
       "title": "Märchen für Kinder",
       "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
       "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1428082709",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -1114,9 +1002,9 @@
       "title": "Brüderchen und Schwesterchen & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/925469448",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1240,9 +1128,9 @@
       "title": "Rotkäppchen & Tapfere Schneiderlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-11366372",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1408,9 +1296,9 @@
       "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-895961744",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1436,9 +1324,9 @@
       "title": "Schneewittchen für Erwachsene & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-61212600",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1562,9 +1450,9 @@
       "title": "Kaiser Trojan hat Ziegenohren & Hans im Glück",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/445633443",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1789,20 +1677,6 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "d86f935ce588de6a@monbijou-feeds",
-      "start": "2026-12-21T11:00:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1649110621",
-      "info_url": "",
-      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -2145,6 +2019,20 @@
       "description": ""
     },
     {
+      "uid": "8a1b1ee34cdece52@monbijou-feeds",
+      "start": "2026-12-23T14:00:00+01:00",
+      "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1971585032",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "e5ab2fa54852b67a@monbijou-feeds",
       "start": "2026-12-23T15:30:00+01:00",
       "title": "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
@@ -2254,6 +2142,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "dab671c0890505dc@monbijou-feeds",
+      "start": "2026-12-25T13:30:00+01:00",
+      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1228016289",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -2383,6 +2285,20 @@
       "description": ""
     },
     {
+      "uid": "f0b02d0d17efed19@monbijou-feeds",
+      "start": "2026-12-26T11:00:00+01:00",
+      "title": "Hase und Igel & Schneewittchen für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/2104207780",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "9dbf6fc25e923c0c@monbijou-feeds",
       "start": "2026-12-26T14:00:00+01:00",
       "title": "Schneewittchen für Kinder & Hase und Igel",
@@ -2509,6 +2425,20 @@
       "description": ""
     },
     {
+      "uid": "42b428feb20e056b@monbijou-feeds",
+      "start": "2026-12-27T11:00:00+01:00",
+      "title": "Die Schneekönigin & Frau Holle für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1424383759",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "bb0e293df1e1200a@monbijou-feeds",
       "start": "2026-12-27T13:30:00+01:00",
       "title": "Hase und Igel & Tapfere Schneiderlein",
@@ -2626,9 +2556,9 @@
       "title": "Schneewittchen für Kinder & Hase und Igel",
       "subtitle": "",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1155004081",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2808,9 +2738,9 @@
       "title": "Frau Holle für Kinder & Der Schneekönigen",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1866340053",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -4175,17 +4105,17 @@
       "description": ""
     },
     {
-      "uid": "2ea457a3bf23183d@monbijou-feeds",
+      "uid": "2676df63d36f9315@monbijou-feeds",
       "start": "2027-01-25T19:30:00+01:00",
-      "title": "Shakespeariment",
-      "subtitle": "Shakespeare. The Real Deal. An ensemble of English speaking actors. One rehearsal, one show. \"The Tempest\"",
+      "title": "Shakespeariment - \"All's Well That Ends Well\"",
+      "subtitle": "Shakespeare. The Real Deal. An ensemble of English speaking actors. One rehearsal, one show. \"Shakespeariment - \"All's Well That Ends Well\"",
       "venue": "Märchenhütten",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1238565205",
       "info_url": "https://monbijou.billeto.net/eventinfo/32287",
       "sold_out": false,
       "english": true,
       "audience": "sonstige",
-      "series": "Shakespeariment",
+      "series": "Shakespeariment - \"All's Well That Ends Well\"",
       "description": "Shakespeare. The Real Deal. One Night Only. New Venue! Even More Seats! A bunch of classical English-speaking actors stranded in Berlin in search of an audience for this beautiful, oft-misunderstood language. They prepare their parts, have one rehearsal and then bring Shakespeare to life in the stunning Monbijou Theater. Best of all, it's free! (obviously we will still pass the hat, cultural funding has been cut and rents are still going up! so bring cash, we're happy to make change for 50s and 100s)"
     },
     {
@@ -4431,7 +4361,7 @@
     {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-12-08T09:30:00+01:00",
+      "first": "2026-12-09T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -4443,26 +4373,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/519939808",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/686112992",
       "dates": [
-        {
-          "start": "2026-12-08T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-08T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-08T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-12-09T09:30:00+01:00",
           "sold_out": true,
@@ -4472,6 +4384,12 @@
         {
           "start": "2026-12-09T11:00:00+01:00",
           "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-09T11:00:00+01:00",
+          "sold_out": false,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
@@ -4502,6 +4420,12 @@
         {
           "start": "2026-12-11T09:30:00+01:00",
           "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-11T09:30:00+01:00",
+          "sold_out": true,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
@@ -4543,7 +4467,7 @@
         },
         {
           "start": "2026-12-16T09:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
@@ -4606,12 +4530,6 @@
           "sold_out": true,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-21T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
         {
           "start": "2026-12-22T09:30:00+01:00",
@@ -4708,7 +4626,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-08T15:30:00+01:00",
+      "first": "2026-12-09T16:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -4797,32 +4715,8 @@
         "Von dem Machandelboom & Hänsel und Gretel",
         "Von dem Machandelboom & Kaiser Trojan hat Ziegenohren"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/73015368",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-144722876",
       "dates": [
-        {
-          "start": "2026-12-08T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Frau Holle & Schneewittchen für Erwachsene",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-08T17:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-08T17:30:00+01:00",
-          "sold_out": true,
-          "title": "Der Froschkönig & Der wolf und die 7 Geißlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-08T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Der Froschkönig & Kaiser Trojan hat Ziegenohren",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-09T16:00:00+01:00",
           "sold_out": false,
@@ -4843,7 +4737,7 @@
         },
         {
           "start": "2026-12-09T19:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Tapfere Schneiderlein",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4957,7 +4851,7 @@
         },
         {
           "start": "2026-12-12T19:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5053,7 +4947,7 @@
         },
         {
           "start": "2026-12-16T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Brüderchen und Schwesterchen & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5083,7 +4977,7 @@
         },
         {
           "start": "2026-12-17T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Tapfere Schneiderlein",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5131,7 +5025,7 @@
         },
         {
           "start": "2026-12-18T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5143,7 +5037,7 @@
         },
         {
           "start": "2026-12-18T21:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Schneewittchen für Erwachsene & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5179,7 +5073,7 @@
         },
         {
           "start": "2026-12-19T19:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Kaiser Trojan hat Ziegenohren & Hans im Glück",
           "subtitle": "Nur für Erwachsene"
         },
@@ -5992,7 +5886,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-08T16:00:00+01:00",
+      "first": "2026-12-10T16:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -6004,6 +5898,7 @@
       "description": "",
       "titles": [
         "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
+        "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
         "Der gestiefelte Kater & Fischer un sin Fru",
         "Der gestiefelte Kater & Hase und Igel",
         "Der gestiefelte Kater & Hänsel und Gretel",
@@ -6018,6 +5913,7 @@
         "Hase und Igel & Der Wolf und die 7 Geißlein",
         "Hase und Igel & Der gestiefelte Kater",
         "Hase und Igel & Rotkäppchen",
+        "Hase und Igel & Schneewittchen für Kinder",
         "Hase und Igel & Tapfere Schneiderlein",
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
         "Rotkäppchen & Hase und Igel",
@@ -6030,14 +5926,8 @@
         "Tapfere Schneiderlein & Rotkäppchen",
         "Tapfere Schneiderlein & Schneewittchen für Kinder"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-684121415",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1611873575",
       "dates": [
-        {
-          "start": "2026-12-08T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Die Schneekönigin & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-10T16:00:00+01:00",
           "sold_out": false,
@@ -6054,12 +5944,6 @@
           "start": "2026-12-12T11:00:00+01:00",
           "sold_out": true,
           "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-12T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Tapfere Schneiderlein",
           "subtitle": "Für Kinder und Familien"
         },
         {
@@ -6088,7 +5972,7 @@
         },
         {
           "start": "2026-12-12T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Tapfere Schneiderlein & Schneewittchen für Kinder",
           "subtitle": "Für Kinder und Familien"
         },
@@ -6225,6 +6109,12 @@
           "subtitle": "Für Kinder und Familien"
         },
         {
+          "start": "2026-12-23T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
           "start": "2026-12-23T15:30:00+01:00",
           "sold_out": true,
           "title": "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
@@ -6234,6 +6124,12 @@
           "start": "2026-12-23T16:00:00+01:00",
           "sold_out": false,
           "title": "Der gestiefelte Kater & Fischer un sin Fru",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-25T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
         {
@@ -6255,6 +6151,12 @@
           "subtitle": "Für Kinder und Familien"
         },
         {
+          "start": "2026-12-26T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
           "start": "2026-12-26T14:00:00+01:00",
           "sold_out": true,
           "title": "Schneewittchen für Kinder & Hase und Igel",
@@ -6270,6 +6172,12 @@
           "start": "2026-12-26T16:00:00+01:00",
           "sold_out": true,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
           "subtitle": "Für Kinder und Familien"
         },
         {
@@ -6298,7 +6206,7 @@
         },
         {
           "start": "2026-12-28T16:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Schneewittchen für Kinder & Hase und Igel",
           "subtitle": ""
         },
@@ -6310,7 +6218,7 @@
         },
         {
           "start": "2026-12-30T16:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Frau Holle für Kinder & Der Schneekönigen",
           "subtitle": "Für Kinder und Familien"
         },
@@ -6377,72 +6285,6 @@
       ]
     },
     {
-      "title": "Knack den Fall !",
-      "guid": "22e79777b3712124",
-      "first": "2026-12-08T19:30:00+01:00",
-      "subtitles": [
-        "Zu Gast in den Märchenhütten",
-        "Zu Gast in den Märchenhütten um 19:30"
-      ],
-      "venues": [
-        "Märchenhütten"
-      ],
-      "english": false,
-      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!",
-      "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/217750084",
-      "dates": [
-        {
-          "start": "2026-12-08T19:30:00+01:00",
-          "sold_out": true,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten um 19:30"
-        },
-        {
-          "start": "2026-12-14T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-04T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-05T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-06T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-04T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-05T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-06T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        }
-      ]
-    },
-    {
       "title": "Christmas Carol - Gastspiel",
       "guid": "1ba7936716d148ae",
       "first": "2026-12-13T14:00:00+01:00",
@@ -6495,6 +6337,65 @@
           "sold_out": false,
           "title": "Christmas Carol - Gastspiel",
           "subtitle": "Sprache - Englisch Nur für Erwachsene"
+        }
+      ]
+    },
+    {
+      "title": "Knack den Fall !",
+      "guid": "22e79777b3712124",
+      "first": "2026-12-14T19:00:00+01:00",
+      "subtitles": [
+        "Zu Gast in den Märchenhütten"
+      ],
+      "venues": [
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!",
+      "titles": [],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/217750084",
+      "dates": [
+        {
+          "start": "2026-12-14T19:00:00+01:00",
+          "sold_out": true,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-04T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-05T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-06T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-04T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-05T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-06T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
         }
       ]
     },
@@ -6562,11 +6463,11 @@
       ]
     },
     {
-      "title": "Shakespeariment",
-      "guid": "aedced9f86f38b3a",
+      "title": "Shakespeariment - \"All's Well That Ends Well\"",
+      "guid": "392bf423ecccf377",
       "first": "2027-01-25T19:30:00+01:00",
       "subtitles": [
-        "Shakespeare. The Real Deal. An ensemble of English speaking actors. One rehearsal, one show. \"The Tempest\""
+        "Shakespeare. The Real Deal. An ensemble of English speaking actors. One rehearsal, one show. \"Shakespeariment - \"All's Well That Ends Well\""
       ],
       "venues": [
         "Märchenhütten"
@@ -6579,8 +6480,8 @@
         {
           "start": "2027-01-25T19:30:00+01:00",
           "sold_out": false,
-          "title": "Shakespeariment",
-          "subtitle": "Shakespeare. The Real Deal. An ensemble of English speaking actors. One rehearsal, one show. \"The Tempest\""
+          "title": "Shakespeariment - \"All's Well That Ends Well\"",
+          "subtitle": "Shakespeare. The Real Deal. An ensemble of English speaking actors. One rehearsal, one show. \"Shakespeariment - \"All's Well That Ends Well\""
         }
       ]
     }
