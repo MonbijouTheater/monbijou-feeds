@@ -1,175 +1,7 @@
 {
-  "generated": "2026-12-10T04:18:49.585066+01:00",
+  "generated": "2026-12-11T00:03:52.268003+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "fbfda8e76e0415a9@monbijou-feeds",
-      "start": "2026-12-10T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1236567910",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "fbfda8e76e0415a9@monbijou-feeds",
-      "start": "2026-12-10T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "4a94d2644342dcf9@monbijou-feeds",
-      "start": "2026-12-10T11:00:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "4a94d2644342dcf9@monbijou-feeds",
-      "start": "2026-12-10T11:00:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/439247433",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "dd61aa047e9ff277@monbijou-feeds",
-      "start": "2026-12-10T15:30:00+01:00",
-      "title": "Frau Holle & Brüderchen und Schwesterchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/555220009",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "4d6445c733541dfd@monbijou-feeds",
-      "start": "2026-12-10T16:00:00+01:00",
-      "title": "Schneewittchen für Kinder & Hase und Igel",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1611873575",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "19e62d79bf549109@monbijou-feeds",
-      "start": "2026-12-10T17:00:00+01:00",
-      "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/87686514",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "5f81e3469a9ad14b@monbijou-feeds",
-      "start": "2026-12-10T17:30:00+01:00",
-      "title": "Der Froschkönig & Frau Holle",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "2c442eb0c7753baf@monbijou-feeds",
-      "start": "2026-12-10T19:00:00+01:00",
-      "title": "Schneewittchen für Erwachsene & Rotkäppchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "3dad1efdea173cee@monbijou-feeds",
-      "start": "2026-12-10T19:30:00+01:00",
-      "title": "Frau Holle & Hänsel und Gretel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "4333347fc930983f@monbijou-feeds",
-      "start": "2026-12-10T21:00:00+01:00",
-      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/726398182",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "20919208aa70341e@monbijou-feeds",
-      "start": "2026-12-10T21:15:00+01:00",
-      "title": "Hänsel und Gretel & Von dem Machandelboom",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1426195764",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "e056cfb71de7ccd9@monbijou-feeds",
       "start": "2026-12-11T09:30:00+01:00",
@@ -227,9 +59,9 @@
       "description": ""
     },
     {
-      "uid": "db05f946400ca03a@monbijou-feeds",
+      "uid": "654051ec4dedcedf@monbijou-feeds",
       "start": "2026-12-11T15:30:00+01:00",
-      "title": "Hase und Igel & Tapfere Schneiderlein",
+      "title": "Hase und Igel & Die Schneekönigin",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1298124870",
@@ -255,14 +87,14 @@
       "description": ""
     },
     {
-      "uid": "0463191416b9324b@monbijou-feeds",
+      "uid": "b62eecac9c48e50a@monbijou-feeds",
       "start": "2026-12-11T17:00:00+01:00",
-      "title": "Tapfere Schneiderlein & Ayşenbrödel",
+      "title": "Rumpelstilzchen & Ayşenbrödel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1063982917",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -484,9 +316,9 @@
       "title": "Die Bremer Stadtmusikanten & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-214188706",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -611,20 +443,6 @@
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1496067562",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "5d645f251554f1bf@monbijou-feeds",
-      "start": "2026-12-13T21:00:00+01:00",
-      "title": "Rumpelstilzchen & Ayşenbrödel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/695278730",
       "info_url": "",
       "sold_out": false,
       "english": false,
@@ -837,6 +655,20 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
+      "english": false,
+      "audience": "schule",
+      "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
+      "uid": "28d1d2e188020f7a@monbijou-feeds",
+      "start": "2026-12-16T09:30:00+01:00",
+      "title": "Märchen für Kinder",
+      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-880540114",
+      "info_url": "",
+      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -1879,6 +1711,20 @@
       "description": ""
     },
     {
+      "uid": "83d2bcf227dce243@monbijou-feeds",
+      "start": "2026-12-23T13:30:00+01:00",
+      "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1971585032",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "b56366c86d68c09a@monbijou-feeds",
       "start": "2026-12-23T14:00:00+01:00",
       "title": "Frau Holle für Kinder & Die Schneekönigen",
@@ -1887,20 +1733,6 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "8a1b1ee34cdece52@monbijou-feeds",
-      "start": "2026-12-23T14:00:00+01:00",
-      "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1971585032",
-      "info_url": "",
-      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2528,9 +2360,9 @@
       "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-232402953",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2873,9 +2705,9 @@
       "description": ""
     },
     {
-      "uid": "19b94ef283c743be@monbijou-feeds",
+      "uid": "5a3195c32d29d227@monbijou-feeds",
       "start": "2027-01-03T17:30:00+01:00",
-      "title": "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
+      "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-866242685",
@@ -3349,6 +3181,20 @@
       "description": ""
     },
     {
+      "uid": "566af6b8ad01b46d@monbijou-feeds",
+      "start": "2027-01-11T19:30:00+01:00",
+      "title": "Theatersport Berlin -Märchenhütten Special",
+      "subtitle": "",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/-56520252",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "sonstige",
+      "series": "Theatersport Berlin -Märchenhütten Special",
+      "description": ""
+    },
+    {
       "uid": "2ecb8c52f04f65f7@monbijou-feeds",
       "start": "2027-01-12T17:30:00+01:00",
       "title": "Fischer un sin Fru & Hans im Glück",
@@ -3710,6 +3556,20 @@
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
+      "description": ""
+    },
+    {
+      "uid": "6c61ec2f16b44ca3@monbijou-feeds",
+      "start": "2027-01-18T19:30:00+01:00",
+      "title": "Theatersport Berlin - Märchenhütten Special",
+      "subtitle": "",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/-1212102394",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "sonstige",
+      "series": "Theatersport Berlin - Märchenhütten Special",
       "description": ""
     },
     {
@@ -4119,6 +3979,20 @@
       "description": ""
     },
     {
+      "uid": "2b6c6891885ea64b@monbijou-feeds",
+      "start": "2027-02-01T19:30:00+01:00",
+      "title": "Theatersport Berlin - Märchenhütten Special",
+      "subtitle": "",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/2022018958",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "sonstige",
+      "series": "Theatersport Berlin - Märchenhütten Special",
+      "description": ""
+    },
+    {
       "uid": "a3102e810d875347@monbijou-feeds",
       "start": "2027-02-04T19:00:00+01:00",
       "title": "Knack den Fall !",
@@ -4235,7 +4109,7 @@
     {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-12-10T09:30:00+01:00",
+      "first": "2026-12-11T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -4248,32 +4122,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1236567910",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1563311588",
       "dates": [
-        {
-          "start": "2026-12-10T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-10T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-10T11:00:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-10T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-12-11T09:30:00+01:00",
           "sold_out": false,
@@ -4325,6 +4175,12 @@
         {
           "start": "2026-12-16T09:30:00+01:00",
           "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-16T09:30:00+01:00",
+          "sold_out": false,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
@@ -4483,7 +4339,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-10T15:30:00+01:00",
+      "first": "2026-12-11T14:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -4504,7 +4360,6 @@
         "Der FroschKönig & Fischer un sin Fru",
         "Der Froschkönig & Der wolf und die 7 Geißlein",
         "Der Froschkönig & Die Bremer Stadtmusikanten",
-        "Der Froschkönig & Frau Holle",
         "Der Froschkönig & Hans im Glück",
         "Der Froschkönig & Hänsel und Gretel",
         "Der Froschkönig & Kaiser Trojan hat Ziegenohren",
@@ -4527,7 +4382,6 @@
         "Frau Holle & Brüderchen und Schwesterchen",
         "Frau Holle & Der Froschkönig",
         "Frau Holle & Die Bremer Stadtmusikanten",
-        "Frau Holle & Hänsel und Gretel",
         "Frau Holle & Rumpelstilzchen",
         "Frau Holle & Schneewittchen für Erwachsene",
         "Frau Holle & Tapfere Schneiderlein",
@@ -4543,6 +4397,7 @@
         "Hänsel und Gretel & Kaiser Trojan hat Ziegenohren",
         "Hänsel und Gretel & Von dem Machandelboom",
         "Kaiser Trojan hat Ziegenohren & Die Bremer Stadtmusikanten",
+        "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
         "Kaiser Trojan hat Ziegenohren & Hans im Glück",
         "Kaiser Trojan hat Ziegenohren & Hänsel und GRetel",
         "Kaiser Trojan hat Ziegenohren & Von dem Machandelboom",
@@ -4557,7 +4412,6 @@
         "Rumpelstilzchen & Tapfere Schneiderlein",
         "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
         "Schneewittchen für Erwachsene & Frau Holle",
-        "Schneewittchen für Erwachsene & Rotkäppchen",
         "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
         "Tapfere Schneiderlein & Ayşenbrödel",
         "Tapfere Schneiderlein & Brüderchen und Schwesterchen",
@@ -4572,50 +4426,8 @@
         "Von dem Machandelboom & Hänsel und Gretel",
         "Von dem Machandelboom & Kaiser Trojan hat Ziegenohren"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/555220009",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-481007611",
       "dates": [
-        {
-          "start": "2026-12-10T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Frau Holle & Brüderchen und Schwesterchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-10T17:00:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-10T17:30:00+01:00",
-          "sold_out": true,
-          "title": "Der Froschkönig & Frau Holle",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-10T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Erwachsene & Rotkäppchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-10T19:30:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle & Hänsel und Gretel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-10T21:00:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-10T21:15:00+01:00",
-          "sold_out": false,
-          "title": "Hänsel und Gretel & Von dem Machandelboom",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-11T14:00:00+01:00",
           "sold_out": false,
@@ -4630,8 +4442,8 @@
         },
         {
           "start": "2026-12-11T17:00:00+01:00",
-          "sold_out": true,
-          "title": "Tapfere Schneiderlein & Ayşenbrödel",
+          "sold_out": false,
+          "title": "Rumpelstilzchen & Ayşenbrödel",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4690,7 +4502,7 @@
         },
         {
           "start": "2026-12-12T21:15:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Die Bremer Stadtmusikanten & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4722,12 +4534,6 @@
           "start": "2026-12-13T19:30:00+01:00",
           "sold_out": false,
           "title": "Der Froschkönig & Hänsel und Gretel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-13T21:00:00+01:00",
-          "sold_out": false,
-          "title": "Rumpelstilzchen & Ayşenbrödel",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5279,7 +5085,7 @@
         {
           "start": "2027-01-03T17:30:00+01:00",
           "sold_out": false,
-          "title": "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
+          "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5707,7 +5513,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-10T16:00:00+01:00",
+      "first": "2026-12-11T15:30:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -5733,6 +5539,7 @@
         "Frau Holle für Kinder & Fischer un sin Fru",
         "Hase und Igel & Der Wolf und die 7 Geißlein",
         "Hase und Igel & Der gestiefelte Kater",
+        "Hase und Igel & Die Schneekönigin",
         "Hase und Igel & Rotkäppchen",
         "Hase und Igel & Schneewittchen für Kinder",
         "Hase und Igel & Tapfere Schneiderlein",
@@ -5747,18 +5554,12 @@
         "Tapfere Schneiderlein & Rotkäppchen",
         "Tapfere Schneiderlein & Schneewittchen für Kinder"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1611873575",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1298124870",
       "dates": [
-        {
-          "start": "2026-12-10T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-11T15:30:00+01:00",
           "sold_out": false,
-          "title": "Hase und Igel & Tapfere Schneiderlein",
+          "title": "Hase und Igel & Die Schneekönigin",
           "subtitle": "Für Kinder und Familien"
         },
         {
@@ -5924,15 +5725,15 @@
           "subtitle": "Für Kinder und Familien"
         },
         {
-          "start": "2026-12-23T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "start": "2026-12-23T13:30:00+01:00",
+          "sold_out": false,
+          "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
           "subtitle": "Für Kinder und Familien"
         },
         {
           "start": "2026-12-23T14:00:00+01:00",
-          "sold_out": false,
-          "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
+          "sold_out": true,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
           "subtitle": "Für Kinder und Familien"
         },
         {
@@ -6033,7 +5834,7 @@
         },
         {
           "start": "2026-12-29T16:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Für Kinder und Familien"
         },
@@ -6263,6 +6064,27 @@
       ]
     },
     {
+      "title": "Theatersport Berlin -Märchenhütten Special",
+      "guid": "aee27d39602c2914",
+      "first": "2027-01-11T19:30:00+01:00",
+      "subtitles": [],
+      "venues": [
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "",
+      "titles": [],
+      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/-56520252",
+      "dates": [
+        {
+          "start": "2027-01-11T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Theatersport Berlin -Märchenhütten Special",
+          "subtitle": ""
+        }
+      ]
+    },
+    {
       "title": "Die Bremer Stadtmusikanten & Frau Holle",
       "guid": "bf1abfbc5d6c203a",
       "first": "2027-01-13T19:30:00+01:00",
@@ -6279,6 +6101,33 @@
           "start": "2027-01-13T19:30:00+01:00",
           "sold_out": false,
           "title": "Die Bremer Stadtmusikanten & Frau Holle",
+          "subtitle": ""
+        }
+      ]
+    },
+    {
+      "title": "Theatersport Berlin - Märchenhütten Special",
+      "guid": "22efedda6c002c09",
+      "first": "2027-01-18T19:30:00+01:00",
+      "subtitles": [],
+      "venues": [
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "",
+      "titles": [],
+      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/-1212102394",
+      "dates": [
+        {
+          "start": "2027-01-18T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Theatersport Berlin - Märchenhütten Special",
+          "subtitle": ""
+        },
+        {
+          "start": "2027-02-01T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Theatersport Berlin - Märchenhütten Special",
           "subtitle": ""
         }
       ]
