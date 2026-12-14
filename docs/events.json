@@ -1,35 +1,7 @@
 {
-  "generated": "2026-12-13T22:54:40.473635+01:00",
+  "generated": "2026-12-14T15:28:01.522688+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "e6170d745c93fc5a@monbijou-feeds",
-      "start": "2026-12-14T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "e6170d745c93fc5a@monbijou-feeds",
-      "start": "2026-12-14T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/22792789",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
     {
       "uid": "ec198387a0a19eb3@monbijou-feeds",
       "start": "2026-12-14T19:00:00+01:00",
@@ -148,9 +120,9 @@
       "title": "Der Froschkönig & Hänsel und Gretel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-2084015902",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -274,9 +246,9 @@
       "title": "Frau Holle & Schneewittchen für Erwachsene",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-645586357",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -372,18 +344,18 @@
       "title": "Rotkäppchen & Tapfere Schneiderlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-11366372",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
       "description": ""
     },
     {
-      "uid": "23d40dea216c006e@monbijou-feeds",
+      "uid": "325113a5d0e937de@monbijou-feeds",
       "start": "2026-12-17T17:30:00+01:00",
-      "title": "Fischer un Sin Fru & König Drosselbart",
+      "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1464867490",
@@ -414,9 +386,9 @@
       "title": "Hans im Glück & Kaiser Trojan hat Ziegenohren",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-191375970",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -445,20 +417,6 @@
       "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
       "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "a90976296accc929@monbijou-feeds",
-      "start": "2026-12-18T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/576123468",
-      "info_url": "",
-      "sold_out": false,
       "english": false,
       "audience": "schule",
       "series": "Märchen für Kitas & Schulen",
@@ -596,9 +554,9 @@
       "title": "Der gestiefelte Kater & Hase und Igel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1118992954",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -610,9 +568,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1123272467",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -689,9 +647,9 @@
       "description": ""
     },
     {
-      "uid": "c2d9a2c9322b8dc4@monbijou-feeds",
+      "uid": "8cf539424743c0f5@monbijou-feeds",
       "start": "2026-12-19T19:30:00+01:00",
-      "title": "Kaiser Trojan hat Ziegenohren & Hans im Glück",
+      "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/",
@@ -717,9 +675,9 @@
       "description": ""
     },
     {
-      "uid": "b63e92baad52e941@monbijou-feeds",
+      "uid": "7a2a77093f9e828c@monbijou-feeds",
       "start": "2026-12-19T21:15:00+01:00",
-      "title": "Hans im Glück & Kaiser Trojan hat Ziegenohren",
+      "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1683151480",
@@ -736,9 +694,9 @@
       "title": "Fischer un sin Frau & Frau Holle für Kinder",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-155396878",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1003,6 +961,20 @@
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/452000135",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "765361fa3f58b9ff@monbijou-feeds",
+      "start": "2026-12-21T17:30:00+01:00",
+      "title": "Blaubart & Fischer un sin Fru",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/210628355",
       "info_url": "",
       "sold_out": false,
       "english": false,
@@ -1352,9 +1324,9 @@
       "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1682684890",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1478,9 +1450,9 @@
       "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-432801176",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1590,9 +1562,9 @@
       "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-298627607",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1604,9 +1576,9 @@
       "title": "Rumpelstilzchen & Ayşenbrödel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-658967266",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1618,9 +1590,9 @@
       "title": "Hänsel und Gretel & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-607802766",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1646,9 +1618,9 @@
       "title": "Frau Holle & Die Bremer Stadtmusikanten",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-570314173",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1758,9 +1730,9 @@
       "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/397245638",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2019,9 +1991,9 @@
       "description": ""
     },
     {
-      "uid": "e657bf20a18e705e@monbijou-feeds",
+      "uid": "5fc3048ad8a5101c@monbijou-feeds",
       "start": "2026-12-30T17:30:00+01:00",
-      "title": "Hans im Glück & Der Froschkönig",
+      "title": "Die Bremer Stadtmusikanten & Der Froschkönig",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1564637267",
@@ -2047,9 +2019,9 @@
       "description": ""
     },
     {
-      "uid": "97dad52a46a85cbf@monbijou-feeds",
+      "uid": "c78c9f4dc04eac45@monbijou-feeds",
       "start": "2026-12-30T19:30:00+01:00",
-      "title": "Der Froschkönig & Hans im Glück",
+      "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-970992375",
@@ -2145,9 +2117,9 @@
       "description": ""
     },
     {
-      "uid": "37f6e52e9f0e6a82@monbijou-feeds",
+      "uid": "894d4accdbacdc93@monbijou-feeds",
       "start": "2027-01-02T16:00:00+01:00",
-      "title": "Kaiser Trojan hat Ziegenohren & Hans im Glück",
+      "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1313268085",
@@ -2173,9 +2145,9 @@
       "description": ""
     },
     {
-      "uid": "2333c1e6e0a206d5@monbijou-feeds",
+      "uid": "fde90ed6f6c6534b@monbijou-feeds",
       "start": "2027-01-02T17:30:00+01:00",
-      "title": "Hans im Glück & Kaiser Trojan hat Ziegenohren",
+      "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/99922630",
@@ -2747,9 +2719,9 @@
       "description": ""
     },
     {
-      "uid": "2ecb8c52f04f65f7@monbijou-feeds",
+      "uid": "ef10d0c9954ddf04@monbijou-feeds",
       "start": "2027-01-12T17:30:00+01:00",
-      "title": "Fischer un sin Fru & Hans im Glück",
+      "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1143083973",
@@ -2775,9 +2747,9 @@
       "description": ""
     },
     {
-      "uid": "575b9597d0019640@monbijou-feeds",
+      "uid": "7b8c5180f95b2730@monbijou-feeds",
       "start": "2027-01-12T19:30:00+01:00",
-      "title": "Hans im Glück & Fischer un sin Fru",
+      "title": "Hänsel und Gretel & Fischer un sin Fru",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-187585588",
@@ -3659,9 +3631,89 @@
   ],
   "productions": [
     {
+      "title": "Knack den Fall !",
+      "guid": "22e79777b3712124",
+      "first": "2026-12-14T19:00:00+01:00",
+      "subtitles": [
+        "Zu Gast in den Märchenhütten"
+      ],
+      "venues": [
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!",
+      "titles": [],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/217750084",
+      "dates": [
+        {
+          "start": "2026-12-14T19:00:00+01:00",
+          "sold_out": true,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-04T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-05T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-02-06T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-04T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-05T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        },
+        {
+          "start": "2027-03-06T19:00:00+01:00",
+          "sold_out": false,
+          "title": "Knack den Fall !",
+          "subtitle": "Zu Gast in den Märchenhütten"
+        }
+      ]
+    },
+    {
+      "title": "Theatersport Berlin - Märchen Special",
+      "guid": "f09004f4d42e6ff8",
+      "first": "2026-12-14T19:30:00+01:00",
+      "subtitles": [],
+      "venues": [
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "",
+      "titles": [],
+      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/1944327877",
+      "dates": [
+        {
+          "start": "2026-12-14T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Theatersport Berlin - Märchen Special",
+          "subtitle": ""
+        }
+      ]
+    },
+    {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-12-14T09:30:00+01:00",
+      "first": "2026-12-15T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -3674,20 +3726,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/22792789",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/474701851",
       "dates": [
-        {
-          "start": "2026-12-14T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-14T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-12-15T09:30:00+01:00",
           "sold_out": true,
@@ -3741,12 +3781,6 @@
           "sold_out": true,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-18T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
         },
         {
           "start": "2026-12-18T11:00:00+01:00",
@@ -3871,86 +3905,6 @@
       ]
     },
     {
-      "title": "Knack den Fall !",
-      "guid": "22e79777b3712124",
-      "first": "2026-12-14T19:00:00+01:00",
-      "subtitles": [
-        "Zu Gast in den Märchenhütten"
-      ],
-      "venues": [
-        "Märchenhütten"
-      ],
-      "english": false,
-      "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!",
-      "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/217750084",
-      "dates": [
-        {
-          "start": "2026-12-14T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-04T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-05T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-02-06T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-04T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-05T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        },
-        {
-          "start": "2027-03-06T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Knack den Fall !",
-          "subtitle": "Zu Gast in den Märchenhütten"
-        }
-      ]
-    },
-    {
-      "title": "Theatersport Berlin - Märchen Special",
-      "guid": "f09004f4d42e6ff8",
-      "first": "2026-12-14T19:30:00+01:00",
-      "subtitles": [],
-      "venues": [
-        "Märchenhütten"
-      ],
-      "english": false,
-      "description": "",
-      "titles": [],
-      "ticket_url": "https://theatersport-berlin.billeto.net/basket/event/10/1944327877",
-      "dates": [
-        {
-          "start": "2026-12-14T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Theatersport Berlin - Märchen Special",
-          "subtitle": ""
-        }
-      ]
-    },
-    {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
       "first": "2026-12-15T15:30:00+01:00",
@@ -4018,19 +3972,19 @@
         },
         {
           "start": "2026-12-19T11:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Der gestiefelte Kater & Hase und Igel",
           "subtitle": "Für Kinder und Familien"
         },
         {
           "start": "2026-12-19T13:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
         {
           "start": "2026-12-20T11:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Fischer un sin Frau & Frau Holle für Kinder",
           "subtitle": "Für Kinder und Familien"
         },
@@ -4168,7 +4122,7 @@
         },
         {
           "start": "2026-12-26T16:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Für Kinder und Familien"
         },
@@ -4301,6 +4255,7 @@
         "Ayşenbrödel & Rumpelstilzchen",
         "Ayşenbrödel & Tapfere Schneiderlein",
         "Blaubart & Die Bremer Stadtmusikanten",
+        "Blaubart & Fischer un sin Fru",
         "Brüderchen und Schwesterchen & Frau Holle",
         "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
         "Der FroschKönig & Fischer un sin Fru",
@@ -4315,11 +4270,10 @@
         "Der Wolf und die 7 Geißlein & Schneewittchen für Erwachsene",
         "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
         "Die Bremer Stadtmusikanten & Blaubart",
+        "Die Bremer Stadtmusikanten & Der Froschkönig",
         "Die Bremer Stadtmusikanten & Kaiser Trojan hat Ziegenohren",
         "Die Bremer Stadtmusikanten & Von dem Machandelboom",
-        "Fischer un Sin Fru & König Drosselbart",
         "Fischer un sin Fru & Der Froschkönig",
-        "Fischer un sin Fru & Hans im Glück",
         "Fischer un sin Fru & Hänsel und Gretel",
         "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
         "Fischer un sin Fru & Von dem Machandelboom",
@@ -4330,9 +4284,7 @@
         "Frau Holle & Schneewittchen für Erwachsene",
         "Frau Holle & Tapfere Schneiderlein",
         "Frau Holle & Von dem Machandelboom",
-        "Hans im Glück & Der Froschkönig",
         "Hans im Glück & Die Bremer Stadtmusikanten",
-        "Hans im Glück & Fischer un sin Fru",
         "Hans im Glück & Kaiser Trojan hat Ziegenohren",
         "Hans im Glück & Von dem Machandelboom",
         "Hänsel und Gretel & Der Froschkönig",
@@ -4385,7 +4337,7 @@
         },
         {
           "start": "2026-12-15T17:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Der Froschkönig & Hänsel und Gretel",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4421,7 +4373,7 @@
         },
         {
           "start": "2026-12-16T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Frau Holle & Schneewittchen für Erwachsene",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4439,14 +4391,14 @@
         },
         {
           "start": "2026-12-17T17:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Rotkäppchen & Tapfere Schneiderlein",
           "subtitle": "Nur für Erwachsene"
         },
         {
           "start": "2026-12-17T17:30:00+01:00",
           "sold_out": false,
-          "title": "Fischer un Sin Fru & König Drosselbart",
+          "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4457,7 +4409,7 @@
         },
         {
           "start": "2026-12-17T19:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Hans im Glück & Kaiser Trojan hat Ziegenohren",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4536,7 +4488,7 @@
         {
           "start": "2026-12-19T19:30:00+01:00",
           "sold_out": true,
-          "title": "Kaiser Trojan hat Ziegenohren & Hans im Glück",
+          "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4548,7 +4500,7 @@
         {
           "start": "2026-12-19T21:15:00+01:00",
           "sold_out": false,
-          "title": "Hans im Glück & Kaiser Trojan hat Ziegenohren",
+          "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4597,6 +4549,12 @@
           "start": "2026-12-21T17:00:00+01:00",
           "sold_out": false,
           "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2026-12-21T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Blaubart & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4673,7 +4631,7 @@
         },
         {
           "start": "2026-12-23T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4703,7 +4661,7 @@
         },
         {
           "start": "2026-12-25T17:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4733,13 +4691,13 @@
         },
         {
           "start": "2026-12-26T17:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Rumpelstilzchen & Ayşenbrödel",
           "subtitle": "Nur für Erwachsene"
         },
         {
           "start": "2026-12-26T17:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Hänsel und Gretel & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4751,7 +4709,7 @@
         },
         {
           "start": "2026-12-26T19:30:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Frau Holle & Die Bremer Stadtmusikanten",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4763,7 +4721,7 @@
         },
         {
           "start": "2026-12-27T17:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4848,7 +4806,7 @@
         {
           "start": "2026-12-30T17:30:00+01:00",
           "sold_out": false,
-          "title": "Hans im Glück & Der Froschkönig",
+          "title": "Die Bremer Stadtmusikanten & Der Froschkönig",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4860,7 +4818,7 @@
         {
           "start": "2026-12-30T19:30:00+01:00",
           "sold_out": false,
-          "title": "Der Froschkönig & Hans im Glück",
+          "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4884,7 +4842,7 @@
         {
           "start": "2027-01-02T16:00:00+01:00",
           "sold_out": false,
-          "title": "Kaiser Trojan hat Ziegenohren & Hans im Glück",
+          "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4896,7 +4854,7 @@
         {
           "start": "2027-01-02T17:30:00+01:00",
           "sold_out": false,
-          "title": "Hans im Glück & Kaiser Trojan hat Ziegenohren",
+          "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5088,7 +5046,7 @@
         {
           "start": "2027-01-12T17:30:00+01:00",
           "sold_out": false,
-          "title": "Fischer un sin Fru & Hans im Glück",
+          "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -5100,7 +5058,7 @@
         {
           "start": "2027-01-12T19:30:00+01:00",
           "sold_out": false,
-          "title": "Hans im Glück & Fischer un sin Fru",
+          "title": "Hänsel und Gretel & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
