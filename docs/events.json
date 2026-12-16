@@ -1,133 +1,7 @@
 {
-  "generated": "2026-12-15T15:08:05.399766+01:00",
+  "generated": "2026-12-16T09:41:40.639612+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "48c8aa6294e1b567@monbijou-feeds",
-      "start": "2026-12-15T15:30:00+01:00",
-      "title": "Rotkäppchen & Schneewittchen für Kinder",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1953063960",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "6cd5be0f251917d6@monbijou-feeds",
-      "start": "2026-12-15T16:00:00+01:00",
-      "title": "Der Froschkönig & Hänsel und Gretel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1857431739",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "52cf9b55206d7312@monbijou-feeds",
-      "start": "2026-12-15T17:00:00+01:00",
-      "title": "Rumpelstilzchen & Tapfere Schneiderlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/882827132",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "e938dce22a54bb2b@monbijou-feeds",
-      "start": "2026-12-15T17:30:00+01:00",
-      "title": "Der Froschkönig & Hänsel und Gretel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-2084015902",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "0595df840ce036c4@monbijou-feeds",
-      "start": "2026-12-15T19:00:00+01:00",
-      "title": "Tapfere Schneiderlein & Rumpelstilzchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "7819b61d50928d65@monbijou-feeds",
-      "start": "2026-12-15T19:30:00+01:00",
-      "title": "Der Wolf und die 7 Geißlein & Der Froschkönig",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/2024431974",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "2ef7526cb3b44896@monbijou-feeds",
-      "start": "2026-12-15T21:00:00+01:00",
-      "title": "Rumpelstilzchen & Ayşenbrödel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1904412890",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "28d1d2e188020f7a@monbijou-feeds",
-      "start": "2026-12-16T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
-    {
-      "uid": "28d1d2e188020f7a@monbijou-feeds",
-      "start": "2026-12-16T09:30:00+01:00",
-      "title": "Märchen für Kinder",
-      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
-      "venue": "Märchenhütten",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-880540114",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "schule",
-      "series": "Märchen für Kitas & Schulen",
-      "description": ""
-    },
     {
       "uid": "f164775ba4c2f1d3@monbijou-feeds",
       "start": "2026-12-16T15:30:00+01:00",
@@ -176,9 +50,9 @@
       "title": "Frau Holle & Schneewittchen für Erwachsene",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-645586357",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -512,9 +386,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1123272467",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1114,9 +988,9 @@
       "title": "Rumpelstilzchen & Ayşenbrödel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1085042896",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1674,9 +1548,9 @@
       "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/397245638",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -3577,7 +3451,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-15T15:30:00+01:00",
+      "first": "2026-12-16T15:30:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -3607,21 +3481,14 @@
         "Hase und Igel & Tapfere Schneiderlein",
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
         "Rotkäppchen & Hase und Igel",
-        "Rotkäppchen & Schneewittchen für Kinder",
         "Rotkäppchen & Tapfere Schneiderlein",
         "Schneewittchen für Kinder & Hase und Igel",
         "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
         "Tapfere Schneiderlein & Hase und Igel",
         "Tapfere Schneiderlein & Rotkäppchen"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1953063960",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1369541747",
       "dates": [
-        {
-          "start": "2026-12-15T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Schneewittchen für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-16T15:30:00+01:00",
           "sold_out": false,
@@ -3648,7 +3515,7 @@
         },
         {
           "start": "2026-12-19T13:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
@@ -3909,7 +3776,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-15T16:00:00+01:00",
+      "first": "2026-12-16T17:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -3989,44 +3856,8 @@
         "Von dem Machandelboom & Hänsel und Gretel",
         "Von dem Machandelboom & Kaiser Trojan hat Ziegenohren"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1857431739",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1040511430",
       "dates": [
-        {
-          "start": "2026-12-15T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Der Froschkönig & Hänsel und Gretel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-15T17:00:00+01:00",
-          "sold_out": false,
-          "title": "Rumpelstilzchen & Tapfere Schneiderlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-15T17:30:00+01:00",
-          "sold_out": false,
-          "title": "Der Froschkönig & Hänsel und Gretel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-15T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Tapfere Schneiderlein & Rumpelstilzchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-15T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Der Wolf und die 7 Geißlein & Der Froschkönig",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-15T21:00:00+01:00",
-          "sold_out": false,
-          "title": "Rumpelstilzchen & Ayşenbrödel",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-16T17:00:00+01:00",
           "sold_out": true,
@@ -4041,7 +3872,7 @@
         },
         {
           "start": "2026-12-16T19:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Frau Holle & Schneewittchen für Erwachsene",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4263,7 +4094,7 @@
         },
         {
           "start": "2026-12-22T19:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rumpelstilzchen & Ayşenbrödel",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4389,7 +4220,7 @@
         },
         {
           "start": "2026-12-27T17:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4974,7 +4805,7 @@
     {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
-      "first": "2026-12-16T09:30:00+01:00",
+      "first": "2026-12-17T09:30:00+01:00",
       "subtitles": [
         "Vorstellungen für Kindergärten und Schulen",
         "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
@@ -4987,20 +4818,8 @@
       "english": false,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-880540114",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/576123468",
       "dates": [
-        {
-          "start": "2026-12-16T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-16T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
         {
           "start": "2026-12-17T09:30:00+01:00",
           "sold_out": true,
