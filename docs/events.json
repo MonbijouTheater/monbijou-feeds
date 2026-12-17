@@ -1,91 +1,7 @@
 {
-  "generated": "2026-12-17T14:25:19.542615+01:00",
+  "generated": "2026-12-17T23:14:11.891176+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "89ac3f6f4d44330a@monbijou-feeds",
-      "start": "2026-12-17T16:00:00+01:00",
-      "title": "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1875162498",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "fa79702976323138@monbijou-feeds",
-      "start": "2026-12-17T17:00:00+01:00",
-      "title": "Rotkäppchen & Tapfere Schneiderlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-11366372",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "f8b87124d3a12e8c@monbijou-feeds",
-      "start": "2026-12-17T17:30:00+01:00",
-      "title": "Der FroschKönig & Fischer un sin Fru",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1464867490",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "9ae972fa19a02ee2@monbijou-feeds",
-      "start": "2026-12-17T19:00:00+01:00",
-      "title": "Tapfere Schneiderlein & Rotkäppchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-709939940",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "e929501c91a60deb@monbijou-feeds",
-      "start": "2026-12-17T19:30:00+01:00",
-      "title": "Der FroschKönig & Fischer un sin Fru",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-191375970",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "8175846129d2c928@monbijou-feeds",
-      "start": "2026-12-17T21:00:00+01:00",
-      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-590859657",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "a90976296accc929@monbijou-feeds",
       "start": "2026-12-18T09:30:00+01:00",
@@ -246,9 +162,9 @@
       "title": "Der gestiefelte Kater & Hase und Igel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1118992954",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -386,9 +302,9 @@
       "title": "Fischer un sin Frau & Frau Holle für Kinder",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-155396878",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -400,9 +316,9 @@
       "title": "Tapfere Schneiderlein & Rotkäppchen",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-986831412",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1434,13 +1350,13 @@
       "uid": "6ea672bc85fd10fb@monbijou-feeds",
       "start": "2026-12-27T17:30:00+01:00",
       "title": "Christmas Carol - Gastspiel",
-      "subtitle": "Sprache - Englisch Nur für Erwachsene",
+      "subtitle": "Sprache - Englisch Für Kinder und Familien",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1078033392",
       "info_url": "",
       "sold_out": false,
       "english": true,
-      "audience": "erwachsene",
+      "audience": "familie",
       "series": "Christmas Carol - Gastspiel",
       "description": ""
     },
@@ -1562,9 +1478,9 @@
       "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-232402953",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1646,9 +1562,9 @@
       "title": "Frau Holle für Kinder & Der Schneekönigen",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1866340053",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1730,9 +1646,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/228493613",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2649,9 +2565,9 @@
       "description": ""
     },
     {
-      "uid": "403e9b51974080fa@monbijou-feeds",
+      "uid": "614e3b2ab000d304@monbijou-feeds",
       "start": "2027-01-16T17:30:00+01:00",
-      "title": "König Drosselbart & Der Froschkönig",
+      "title": "Frau Holle & Der Froschkönig",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/396060369",
@@ -3323,9 +3239,161 @@
   ],
   "productions": [
     {
+      "title": "Märchen für Kitas & Schulen",
+      "guid": "b28b5f5629573ce3",
+      "first": "2026-12-18T09:30:00+01:00",
+      "subtitles": [
+        "Vorstellungen für Kindergärten und Schulen",
+        "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
+        "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+      ],
+      "venues": [
+        "Jacobhütte",
+        "Märchenhütten"
+      ],
+      "english": false,
+      "description": "",
+      "titles": [],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/576123468",
+      "dates": [
+        {
+          "start": "2026-12-18T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-18T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-18T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-21T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-21T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-21T11:00:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-21T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-22T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen"
+        },
+        {
+          "start": "2026-12-22T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2026-12-22T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-04T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-07T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-14T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-14T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-18T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-19T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-21T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-22T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-27T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-01-28T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-02-16T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
+        {
+          "start": "2027-02-22T09:30:00+01:00",
+          "sold_out": false,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        }
+      ]
+    },
+    {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-17T16:00:00+01:00",
+      "first": "2026-12-18T15:30:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -3336,7 +3404,6 @@
       "english": false,
       "description": "",
       "titles": [
-        "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
         "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
         "Der gestiefelte Kater & Fischer un sin Fru",
         "Der gestiefelte Kater & Hase und Igel",
@@ -3361,14 +3428,8 @@
         "Tapfere Schneiderlein & Hase und Igel",
         "Tapfere Schneiderlein & Rotkäppchen"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1875162498",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/144521789",
       "dates": [
-        {
-          "start": "2026-12-17T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-18T15:30:00+01:00",
           "sold_out": false,
@@ -3377,7 +3438,7 @@
         },
         {
           "start": "2026-12-19T11:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Der gestiefelte Kater & Hase und Igel",
           "subtitle": "Für Kinder und Familien"
         },
@@ -3389,13 +3450,13 @@
         },
         {
           "start": "2026-12-20T11:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Fischer un sin Frau & Frau Holle für Kinder",
           "subtitle": "Für Kinder und Familien"
         },
         {
           "start": "2026-12-20T13:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Tapfere Schneiderlein & Rotkäppchen",
           "subtitle": "Für Kinder und Familien"
         },
@@ -3569,19 +3630,19 @@
         },
         {
           "start": "2026-12-29T16:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Für Kinder und Familien"
         },
         {
           "start": "2026-12-30T16:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Frau Holle für Kinder & Der Schneekönigen",
           "subtitle": "Für Kinder und Familien"
         },
         {
           "start": "2026-12-31T15:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
@@ -3644,7 +3705,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-17T17:00:00+01:00",
+      "first": "2026-12-18T16:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -3699,9 +3760,7 @@
         "Kaiser Trojan hat Ziegenohren & Hänsel und GRetel",
         "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
         "Kaiser Trojan hat Ziegenöhren & Der Froschkönig",
-        "König Drosselbart & Der Froschkönig",
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
-        "Rotkäppchen & Tapfere Schneiderlein",
         "Rumpelstilzchen & Ayşenbrödel",
         "Rumpelstilzchen & Frau Holle",
         "Rumpelstilzchen & Tapfere Schneiderlein",
@@ -3711,45 +3770,14 @@
         "Tapfere Schneiderlein & Ayşenbrödel",
         "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
         "Tapfere Schneiderlein & Frau Holle",
-        "Tapfere Schneiderlein & Rotkäppchen",
         "Tapfere Schneiderlein & Rumpelstilzchen",
         "Tapfere Schneiderlein & Schneewittchen für Erwachsene",
         "Von dem Machandelboom & Blaubart",
         "Von dem Machandelboom & Der Froschkönig",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-11366372",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-92781095",
       "dates": [
-        {
-          "start": "2026-12-17T17:00:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Tapfere Schneiderlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-17T17:30:00+01:00",
-          "sold_out": false,
-          "title": "Der FroschKönig & Fischer un sin Fru",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-17T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Tapfere Schneiderlein & Rotkäppchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-17T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Der FroschKönig & Fischer un sin Fru",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-17T21:00:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-18T16:00:00+01:00",
           "sold_out": false,
@@ -4449,7 +4477,7 @@
         {
           "start": "2027-01-16T17:30:00+01:00",
           "sold_out": false,
-          "title": "König Drosselbart & Der Froschkönig",
+          "title": "Frau Holle & Der Froschkönig",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -4635,163 +4663,12 @@
       ]
     },
     {
-      "title": "Märchen für Kitas & Schulen",
-      "guid": "b28b5f5629573ce3",
-      "first": "2026-12-18T09:30:00+01:00",
-      "subtitles": [
-        "Vorstellungen für Kindergärten und Schulen",
-        "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre",
-        "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-      ],
-      "venues": [
-        "Jacobhütte",
-        "Märchenhütten"
-      ],
-      "english": false,
-      "description": "",
-      "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/576123468",
-      "dates": [
-        {
-          "start": "2026-12-18T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-18T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-18T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-21T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-21T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-21T11:00:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen - ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-21T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-22T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen"
-        },
-        {
-          "start": "2026-12-22T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2026-12-22T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-04T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-07T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-14T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-14T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-18T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-19T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-21T09:30:00+01:00",
-          "sold_out": true,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-22T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-27T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-01-28T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-02-16T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        },
-        {
-          "start": "2027-02-22T09:30:00+01:00",
-          "sold_out": false,
-          "title": "Märchen für Kinder",
-          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
-        }
-      ]
-    },
-    {
       "title": "Christmas Carol - Gastspiel",
       "guid": "1ba7936716d148ae",
       "first": "2026-12-18T22:30:00+01:00",
       "subtitles": [
         "Nur für Erwachsene - Sprache Englisch",
+        "Sprache - Englisch Für Kinder und Familien",
         "Sprache - Englisch Für Kinder und familien",
         "Sprache - Englisch Nur für Erwachsene"
       ],
@@ -4825,7 +4702,7 @@
           "start": "2026-12-27T17:30:00+01:00",
           "sold_out": false,
           "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Nur für Erwachsene"
+          "subtitle": "Sprache - Englisch Für Kinder und Familien"
         },
         {
           "start": "2026-12-27T19:30:00+01:00",
