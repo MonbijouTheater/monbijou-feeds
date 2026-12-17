@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:12:53.731871+01:00",
+  "generated": "2026-12-17T07:05:11.795016+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
     {
@@ -92,9 +92,9 @@
       "title": "Tapfere Schneiderlein & Rotkäppchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-709939940",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1562,9 +1562,9 @@
       "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-2041477407",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -1604,9 +1604,9 @@
       "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-232402953",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -3781,7 +3781,7 @@
         },
         {
           "start": "2026-12-29T16:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Für Kinder und Familien"
         },
@@ -3947,7 +3947,7 @@
         },
         {
           "start": "2026-12-17T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Tapfere Schneiderlein & Rotkäppchen",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4289,7 +4289,7 @@
         },
         {
           "start": "2026-12-28T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
           "subtitle": "Nur für Erwachsene"
         },
