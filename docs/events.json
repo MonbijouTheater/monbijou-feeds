@@ -1,119 +1,7 @@
 {
-  "generated": "2026-12-18T13:59:02.339559+01:00",
+  "generated": "2026-12-18T23:09:56.952791+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "93072f0a25db0c2e@monbijou-feeds",
-      "start": "2026-12-18T15:30:00+01:00",
-      "title": "Rotkäppchen & Hase und Igel",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/144521789",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "93a76c5c7f00279b@monbijou-feeds",
-      "start": "2026-12-18T16:00:00+01:00",
-      "title": "Die Bremer Stadtmusikanten & Kaiser Trojan hat Ziegenohren",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-92781095",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "d983ac1a38a30e33@monbijou-feeds",
-      "start": "2026-12-18T17:00:00+01:00",
-      "title": "Frau Holle & Brüderchen und Schwesterchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "0b8cd0d7df7ad56b@monbijou-feeds",
-      "start": "2026-12-18T17:30:00+01:00",
-      "title": "Blaubart & Die Bremer Stadtmusikanten",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "8ad1cb9b054394e4@monbijou-feeds",
-      "start": "2026-12-18T19:00:00+01:00",
-      "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "51d1e07b7d271935@monbijou-feeds",
-      "start": "2026-12-18T19:30:00+01:00",
-      "title": "Die Bremer Stadtmusikanten & Kaiser Trojan hat Ziegenohren",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "99f8b32c66d3a7e2@monbijou-feeds",
-      "start": "2026-12-18T21:00:00+01:00",
-      "title": "Schneewittchen für Erwachsene & Frau Holle",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "c424568dcedb293f@monbijou-feeds",
-      "start": "2026-12-18T22:30:00+01:00",
-      "title": "Christmas Carol - Gastspiel",
-      "subtitle": "Nur für Erwachsene - Sprache Englisch",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-790195531",
-      "info_url": "",
-      "sold_out": false,
-      "english": true,
-      "audience": "erwachsene",
-      "series": "Christmas Carol - Gastspiel",
-      "description": ""
-    },
     {
       "uid": "36336a0bfbdbe2a1@monbijou-feeds",
       "start": "2026-12-19T11:00:00+01:00",
@@ -232,9 +120,9 @@
       "title": "Tapfere Schneiderlein & Rumpelstilzchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-451225055",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -406,6 +294,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "de55be40ce11299d@monbijou-feeds",
+      "start": "2026-12-21T09:30:00+01:00",
+      "title": "Märchen für Kinder",
+      "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre",
+      "venue": "Märchenhütten",
+      "ticket_url": "https://monbijou.billeto.net/",
+      "info_url": "",
+      "sold_out": true,
+      "english": false,
+      "audience": "schule",
+      "series": "Märchen für Kitas & Schulen",
       "description": ""
     },
     {
@@ -857,9 +759,9 @@
       "description": ""
     },
     {
-      "uid": "37abe7a5615b5df1@monbijou-feeds",
+      "uid": "adb8b48fa4e5f326@monbijou-feeds",
       "start": "2026-12-23T17:30:00+01:00",
-      "title": "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
+      "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1302406108",
@@ -1142,9 +1044,9 @@
       "title": "Hänsel und Gretel & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-607802766",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -3185,7 +3087,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-18T15:30:00+01:00",
+      "first": "2026-12-19T11:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -3220,14 +3122,8 @@
         "Tapfere Schneiderlein & Hase und Igel",
         "Tapfere Schneiderlein & Rotkäppchen"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/144521789",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1759785346",
       "dates": [
-        {
-          "start": "2026-12-18T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-19T11:00:00+01:00",
           "sold_out": true,
@@ -3497,7 +3393,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-18T16:00:00+01:00",
+      "first": "2026-12-19T15:30:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -3568,44 +3464,8 @@
         "Von dem Machandelboom & Der Froschkönig",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-92781095",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1911134135",
       "dates": [
-        {
-          "start": "2026-12-18T16:00:00+01:00",
-          "sold_out": false,
-          "title": "Die Bremer Stadtmusikanten & Kaiser Trojan hat Ziegenohren",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-18T17:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle & Brüderchen und Schwesterchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-18T17:30:00+01:00",
-          "sold_out": true,
-          "title": "Blaubart & Die Bremer Stadtmusikanten",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-18T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-18T19:30:00+01:00",
-          "sold_out": true,
-          "title": "Die Bremer Stadtmusikanten & Kaiser Trojan hat Ziegenohren",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-18T21:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Erwachsene & Frau Holle",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-19T15:30:00+01:00",
           "sold_out": false,
@@ -3644,7 +3504,7 @@
         },
         {
           "start": "2026-12-19T21:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Tapfere Schneiderlein & Rumpelstilzchen",
           "subtitle": "Nur für Erwachsene"
         },
@@ -3777,7 +3637,7 @@
         {
           "start": "2026-12-23T17:30:00+01:00",
           "sold_out": false,
-          "title": "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
+          "title": "Kaiser Trojan hat Ziegenohren & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -3848,7 +3708,7 @@
         },
         {
           "start": "2026-12-26T17:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Hänsel und Gretel & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
@@ -4455,56 +4315,6 @@
       ]
     },
     {
-      "title": "Christmas Carol - Gastspiel",
-      "guid": "1ba7936716d148ae",
-      "first": "2026-12-18T22:30:00+01:00",
-      "subtitles": [
-        "Nur für Erwachsene - Sprache Englisch",
-        "Sprache - Englisch Für Kinder und Familien",
-        "Sprache - Englisch Für Kinder und familien",
-        "Sprache - Englisch Nur für Erwachsene"
-      ],
-      "venues": [
-        "Wilhelmhütte"
-      ],
-      "english": true,
-      "description": "",
-      "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-790195531",
-      "dates": [
-        {
-          "start": "2026-12-18T22:30:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Nur für Erwachsene - Sprache Englisch"
-        },
-        {
-          "start": "2026-12-23T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Für Kinder und familien"
-        },
-        {
-          "start": "2026-12-26T21:15:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-27T17:30:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-27T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Nur für Erwachsene"
-        }
-      ]
-    },
-    {
       "title": "Märchen für Kitas & Schulen",
       "guid": "b28b5f5629573ce3",
       "first": "2026-12-21T09:30:00+01:00",
@@ -4522,6 +4332,12 @@
       "titles": [],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1649110621",
       "dates": [
+        {
+          "start": "2026-12-21T09:30:00+01:00",
+          "sold_out": true,
+          "title": "Märchen für Kinder",
+          "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        },
         {
           "start": "2026-12-21T09:30:00+01:00",
           "sold_out": true,
@@ -4629,6 +4445,49 @@
           "sold_out": false,
           "title": "Märchen für Kinder",
           "subtitle": "Vorstellungen für Kindergärten und Schulen ab 4 Jahre"
+        }
+      ]
+    },
+    {
+      "title": "Christmas Carol - Gastspiel",
+      "guid": "1ba7936716d148ae",
+      "first": "2026-12-23T11:00:00+01:00",
+      "subtitles": [
+        "Sprache - Englisch Für Kinder und Familien",
+        "Sprache - Englisch Für Kinder und familien",
+        "Sprache - Englisch Nur für Erwachsene"
+      ],
+      "venues": [
+        "Wilhelmhütte"
+      ],
+      "english": true,
+      "description": "",
+      "titles": [],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1618939323",
+      "dates": [
+        {
+          "start": "2026-12-23T11:00:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Für Kinder und familien"
+        },
+        {
+          "start": "2026-12-26T21:15:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Nur für Erwachsene"
+        },
+        {
+          "start": "2026-12-27T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Nur für Erwachsene"
         }
       ]
     },
