@@ -1,35 +1,7 @@
 {
-  "generated": "2026-12-19T22:28:11.394322+01:00",
+  "generated": "2026-12-20T13:35:15.804372+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "b9e25895fa54c104@monbijou-feeds",
-      "start": "2026-12-20T11:00:00+01:00",
-      "title": "Fischer un sin Frau & Frau Holle für Kinder",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "34a9ce609530e256@monbijou-feeds",
-      "start": "2026-12-20T13:30:00+01:00",
-      "title": "Tapfere Schneiderlein & Rotkäppchen",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
     {
       "uid": "1cdc04342854aa99@monbijou-feeds",
       "start": "2026-12-20T14:00:00+01:00",
@@ -554,9 +526,9 @@
       "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1971585032",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2947,7 +2919,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-20T11:00:00+01:00",
+      "first": "2026-12-20T14:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -2963,7 +2935,6 @@
         "Der gestiefelte Kater & Hase und Igel",
         "Der gestiefelte Kater & Hänsel und Gretel",
         "Die Schneekönigin & Frau Holle für Kinder",
-        "Fischer un sin Frau & Frau Holle für Kinder",
         "Fischer un sin Fru & Der gestiefelte Kater",
         "Fischer un sin Fru & Hase und Igel",
         "Fischer un sin Fru & Hänsel und Gretel",
@@ -2979,23 +2950,10 @@
         "Rotkäppchen & Tapfere Schneiderlein",
         "Schneewittchen für Kinder & Hase und Igel",
         "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
-        "Tapfere Schneiderlein & Hase und Igel",
-        "Tapfere Schneiderlein & Rotkäppchen"
+        "Tapfere Schneiderlein & Hase und Igel"
       ],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1759785346",
       "dates": [
-        {
-          "start": "2026-12-20T11:00:00+01:00",
-          "sold_out": true,
-          "title": "Fischer un sin Frau & Frau Holle für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-20T13:30:00+01:00",
-          "sold_out": true,
-          "title": "Tapfere Schneiderlein & Rotkäppchen",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-20T14:00:00+01:00",
           "sold_out": true,
@@ -3058,7 +3016,7 @@
         },
         {
           "start": "2026-12-23T13:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
           "subtitle": "Für Kinder und Familien"
         },
