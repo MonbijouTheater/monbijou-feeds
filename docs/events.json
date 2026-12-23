@@ -1,49 +1,7 @@
 {
-  "generated": "2026-12-23T07:14:05.163891+01:00",
+  "generated": "2026-12-23T15:02:46.539416+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "5db0ce4c394d83d3@monbijou-feeds",
-      "start": "2026-12-23T11:00:00+01:00",
-      "title": "Christmas Carol - Gastspiel",
-      "subtitle": "Sprache - Englisch Für Kinder und familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1618939323",
-      "info_url": "",
-      "sold_out": false,
-      "english": true,
-      "audience": "familie",
-      "series": "Christmas Carol - Gastspiel",
-      "description": ""
-    },
-    {
-      "uid": "83d2bcf227dce243@monbijou-feeds",
-      "start": "2026-12-23T13:30:00+01:00",
-      "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "b56366c86d68c09a@monbijou-feeds",
-      "start": "2026-12-23T14:00:00+01:00",
-      "title": "Frau Holle für Kinder & Die Schneekönigen",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
     {
       "uid": "e5ab2fa54852b67a@monbijou-feeds",
       "start": "2026-12-23T15:30:00+01:00",
@@ -106,9 +64,9 @@
       "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1682684890",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -400,9 +358,9 @@
       "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1508043468",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -428,9 +386,9 @@
       "title": "Die Schneekönigin & Frau Holle für Kinder",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1424383759",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2399,52 +2357,9 @@
   ],
   "productions": [
     {
-      "title": "Christmas Carol - Gastspiel",
-      "guid": "1ba7936716d148ae",
-      "first": "2026-12-23T11:00:00+01:00",
-      "subtitles": [
-        "Sprache - Englisch Für Kinder und Familien",
-        "Sprache - Englisch Für Kinder und familien",
-        "Sprache - Englisch Nur für Erwachsene"
-      ],
-      "venues": [
-        "Wilhelmhütte"
-      ],
-      "english": true,
-      "description": "",
-      "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1618939323",
-      "dates": [
-        {
-          "start": "2026-12-23T11:00:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Für Kinder und familien"
-        },
-        {
-          "start": "2026-12-26T21:15:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-27T17:30:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-27T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Nur für Erwachsene"
-        }
-      ]
-    },
-    {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-23T13:30:00+01:00",
+      "first": "2026-12-23T15:30:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -2455,7 +2370,6 @@
       "english": false,
       "description": "",
       "titles": [
-        "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
         "Der gestiefelte Kater & Fischer un sin Fru",
         "Der gestiefelte Kater & Hase und Igel",
         "Die Schneekönigin & Frau Holle für Kinder",
@@ -2473,18 +2387,6 @@
       ],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1228016289",
       "dates": [
-        {
-          "start": "2026-12-23T13:30:00+01:00",
-          "sold_out": true,
-          "title": "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-23T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle für Kinder & Die Schneekönigen",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-23T15:30:00+01:00",
           "sold_out": true,
@@ -2547,7 +2449,7 @@
         },
         {
           "start": "2026-12-27T11:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Die Schneekönigin & Frau Holle für Kinder",
           "subtitle": "Für Kinder und Familien"
         },
@@ -2735,7 +2637,7 @@
         },
         {
           "start": "2026-12-23T19:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
           "subtitle": "Nur für Erwachsene"
         },
@@ -2813,7 +2715,7 @@
         },
         {
           "start": "2026-12-26T21:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
           "subtitle": "Nur für Erwachsene"
         },
@@ -3398,6 +3300,42 @@
           "sold_out": false,
           "title": "Die Bremer Stadtmusikanten & Blaubart",
           "subtitle": "Nur für Erwachsene"
+        }
+      ]
+    },
+    {
+      "title": "Christmas Carol - Gastspiel",
+      "guid": "1ba7936716d148ae",
+      "first": "2026-12-26T21:15:00+01:00",
+      "subtitles": [
+        "Sprache - Englisch Für Kinder und Familien",
+        "Sprache - Englisch Nur für Erwachsene"
+      ],
+      "venues": [
+        "Wilhelmhütte"
+      ],
+      "english": true,
+      "description": "",
+      "titles": [],
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/369377007",
+      "dates": [
+        {
+          "start": "2026-12-26T21:15:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Nur für Erwachsene"
+        },
+        {
+          "start": "2026-12-27T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Für Kinder und Familien"
+        },
+        {
+          "start": "2026-12-27T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Christmas Carol - Gastspiel",
+          "subtitle": "Sprache - Englisch Nur für Erwachsene"
         }
       ]
     },
