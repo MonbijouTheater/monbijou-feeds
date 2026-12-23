@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T00:16:49.975006+01:00",
+  "generated": "2026-12-23T07:14:05.163891+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
     {
@@ -862,9 +862,9 @@
       "title": "Der gestiefelte Kater & Hase und Igel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/666258306",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -2601,7 +2601,7 @@
         },
         {
           "start": "2027-01-02T14:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Der gestiefelte Kater & Hase und Igel",
           "subtitle": "Für Kinder und Familien"
         },
