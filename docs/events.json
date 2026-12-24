@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:12:32.949686+01:00",
+  "generated": "2026-12-24T19:55:09.699470+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
     {
@@ -8,9 +8,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1228016289",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -36,9 +36,9 @@
       "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1975481448",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -78,9 +78,9 @@
       "title": "Fischer un sin Fru & Hänsel und Gretel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-432801176",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2272,11 +2272,11 @@
         "Schneewittchen für Kinder & Hase und Igel",
         "Tapfere Schneiderlein & Hase und Igel"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1228016289",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1730193486",
       "dates": [
         {
           "start": "2026-12-25T13:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
@@ -2288,7 +2288,7 @@
         },
         {
           "start": "2026-12-25T15:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
           "subtitle": "Für Kinder und Familien"
         },
@@ -2497,7 +2497,7 @@
         "Von dem Machandelboom & Der Froschkönig",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-432801176",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1719755871",
       "dates": [
         {
           "start": "2026-12-25T17:00:00+01:00",
@@ -2507,7 +2507,7 @@
         },
         {
           "start": "2026-12-25T17:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Fischer un sin Fru & Hänsel und Gretel",
           "subtitle": "Nur für Erwachsene"
         },
