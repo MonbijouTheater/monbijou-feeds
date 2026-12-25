@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:55:09.699470+01:00",
+  "generated": "2026-12-25T07:24:13.247542+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
     {
@@ -610,9 +610,9 @@
       "title": "Schneewittchen für Erwachsene & Frau Holle",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1572424687",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2645,7 +2645,7 @@
         },
         {
           "start": "2026-12-30T19:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Schneewittchen für Erwachsene & Frau Holle",
           "subtitle": "Nur für Erwachsene"
         },
