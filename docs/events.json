@@ -1,35 +1,7 @@
 {
-  "generated": "2026-12-26T07:10:53.145473+01:00",
+  "generated": "2026-12-26T14:24:49.365806+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "f0b02d0d17efed19@monbijou-feeds",
-      "start": "2026-12-26T11:00:00+01:00",
-      "title": "Hase und Igel & Schneewittchen für Kinder",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "9dbf6fc25e923c0c@monbijou-feeds",
-      "start": "2026-12-26T14:00:00+01:00",
-      "title": "Schneewittchen für Kinder & Hase und Igel",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
     {
       "uid": "037e863dcc29e249@monbijou-feeds",
       "start": "2026-12-26T15:30:00+01:00",
@@ -87,28 +59,28 @@
       "description": ""
     },
     {
-      "uid": "e30b83cbc46561ee@monbijou-feeds",
+      "uid": "49f921c1e24f9963@monbijou-feeds",
       "start": "2026-12-26T19:00:00+01:00",
-      "title": "Ayşenbrödel & Rotkäppchen",
+      "title": "Ayşenbrödel & Rumpelstilzchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-597410840",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
       "description": ""
     },
     {
-      "uid": "db5ee19185f4afba@monbijou-feeds",
+      "uid": "9f31c132198d8599@monbijou-feeds",
       "start": "2026-12-26T19:30:00+01:00",
-      "title": "Frau Holle & Die Bremer Stadtmusikanten",
+      "title": "Frau Holle & Hänsel und Gretel",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-570314173",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -148,9 +120,9 @@
       "title": "Die Schneekönigin & Frau Holle für Kinder",
       "subtitle": "Für Kinder und Familien",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1424383759",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -288,9 +260,9 @@
       "title": "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/570561963",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -316,9 +288,9 @@
       "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
       "subtitle": "Nur für Erwachsene",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-2041477407",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2121,7 +2093,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-26T11:00:00+01:00",
+      "first": "2026-12-26T15:30:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -2140,26 +2112,13 @@
         "Frau Holle für Kinder & Der Schneekönigen",
         "Frau Holle für Kinder & Die Schneekönigen",
         "Hase und Igel & Der gestiefelte Kater",
-        "Hase und Igel & Schneewittchen für Kinder",
         "Hase und Igel & Tapfere Schneiderlein",
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
         "Schneewittchen für Kinder & Hase und Igel",
         "Tapfere Schneiderlein & Hase und Igel"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1424383759",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1704006026",
       "dates": [
-        {
-          "start": "2026-12-26T11:00:00+01:00",
-          "sold_out": true,
-          "title": "Hase und Igel & Schneewittchen für Kinder",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-26T14:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-26T15:30:00+01:00",
           "sold_out": true,
@@ -2174,7 +2133,7 @@
         },
         {
           "start": "2026-12-27T11:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Die Schneekönigin & Frau Holle für Kinder",
           "subtitle": "Für Kinder und Familien"
         },
@@ -2296,7 +2255,6 @@
       "english": false,
       "description": "",
       "titles": [
-        "Ayşenbrödel & Rotkäppchen",
         "Ayşenbrödel & Rumpelstilzchen",
         "Ayşenbrödel & Tapfere Schneiderlein",
         "Blaubart & Die Bremer Stadtmusikanten",
@@ -2318,6 +2276,7 @@
         "Frau Holle & Brüderchen und Schwesterchen",
         "Frau Holle & Der Froschkönig",
         "Frau Holle & Die Bremer Stadtmusikanten",
+        "Frau Holle & Hänsel und Gretel",
         "Frau Holle & Tapfere Schneiderlein",
         "Frau Holle & Von dem Machandelboom",
         "Hänsel und Gretel & Der Froschkönig",
@@ -2346,7 +2305,7 @@
         "Von dem Machandelboom & Der Froschkönig",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/570561963",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-597410840",
       "dates": [
         {
           "start": "2026-12-26T17:00:00+01:00",
@@ -2362,14 +2321,14 @@
         },
         {
           "start": "2026-12-26T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Ayşenbrödel & Rotkäppchen",
+          "sold_out": false,
+          "title": "Ayşenbrödel & Rumpelstilzchen",
           "subtitle": "Nur für Erwachsene"
         },
         {
           "start": "2026-12-26T19:30:00+01:00",
-          "sold_out": true,
-          "title": "Frau Holle & Die Bremer Stadtmusikanten",
+          "sold_out": false,
+          "title": "Frau Holle & Hänsel und Gretel",
           "subtitle": "Nur für Erwachsene"
         },
         {
@@ -2392,7 +2351,7 @@
         },
         {
           "start": "2026-12-28T17:00:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
           "subtitle": "Nur für Erwachsene"
         },
@@ -2404,7 +2363,7 @@
         },
         {
           "start": "2026-12-28T19:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
           "subtitle": "Nur für Erwachsene"
         },
