@@ -1,119 +1,7 @@
 {
-  "generated": "2026-12-26T14:24:49.365806+01:00",
+  "generated": "2026-12-26T23:01:20.656331+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "037e863dcc29e249@monbijou-feeds",
-      "start": "2026-12-26T15:30:00+01:00",
-      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "aa8813ab7ebe8e97@monbijou-feeds",
-      "start": "2026-12-26T16:00:00+01:00",
-      "title": "Fischer un sin Fru & Hänsel und Gretel",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "9e37fb3262a8c18a@monbijou-feeds",
-      "start": "2026-12-26T17:00:00+01:00",
-      "title": "Rumpelstilzchen & Ayşenbrödel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "afe17d51aa1562df@monbijou-feeds",
-      "start": "2026-12-26T17:30:00+01:00",
-      "title": "Hänsel und Gretel & Frau Holle",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "49f921c1e24f9963@monbijou-feeds",
-      "start": "2026-12-26T19:00:00+01:00",
-      "title": "Ayşenbrödel & Rumpelstilzchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-597410840",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "9f31c132198d8599@monbijou-feeds",
-      "start": "2026-12-26T19:30:00+01:00",
-      "title": "Frau Holle & Hänsel und Gretel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-570314173",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "dc3a2d6ea8a81b26@monbijou-feeds",
-      "start": "2026-12-26T21:00:00+01:00",
-      "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "591b780bd491ebd5@monbijou-feeds",
-      "start": "2026-12-26T21:15:00+01:00",
-      "title": "Christmas Carol - Gastspiel",
-      "subtitle": "Sprache - Englisch Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/369377007",
-      "info_url": "",
-      "sold_out": false,
-      "english": true,
-      "audience": "erwachsene",
-      "series": "Christmas Carol - Gastspiel",
-      "description": ""
-    },
     {
       "uid": "42b428feb20e056b@monbijou-feeds",
       "start": "2026-12-27T11:00:00+01:00",
@@ -470,9 +358,9 @@
       "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-970992375",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -2093,7 +1981,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-26T15:30:00+01:00",
+      "first": "2026-12-27T11:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -2119,18 +2007,6 @@
       ],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1704006026",
       "dates": [
-        {
-          "start": "2026-12-26T15:30:00+01:00",
-          "sold_out": true,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
-          "start": "2026-12-26T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Fischer un sin Fru & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-27T11:00:00+01:00",
           "sold_out": true,
@@ -2244,7 +2120,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-26T17:00:00+01:00",
+      "first": "2026-12-27T17:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -2276,12 +2152,10 @@
         "Frau Holle & Brüderchen und Schwesterchen",
         "Frau Holle & Der Froschkönig",
         "Frau Holle & Die Bremer Stadtmusikanten",
-        "Frau Holle & Hänsel und Gretel",
         "Frau Holle & Tapfere Schneiderlein",
         "Frau Holle & Von dem Machandelboom",
         "Hänsel und Gretel & Der Froschkönig",
         "Hänsel und Gretel & Fischer un sin Fru",
-        "Hänsel und Gretel & Frau Holle",
         "Hänsel und Gretel & Kaiser Trojan hat Ziegenohren",
         "Hänsel und Gretel & Von dem Machandelboom",
         "Kaiser Trojan hat Ziegenohren & Die Bremer Stadtmusikanten",
@@ -2305,38 +2179,8 @@
         "Von dem Machandelboom & Der Froschkönig",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-597410840",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-363513026",
       "dates": [
-        {
-          "start": "2026-12-26T17:00:00+01:00",
-          "sold_out": true,
-          "title": "Rumpelstilzchen & Ayşenbrödel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-26T17:30:00+01:00",
-          "sold_out": true,
-          "title": "Hänsel und Gretel & Frau Holle",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-26T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Ayşenbrödel & Rumpelstilzchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-26T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Frau Holle & Hänsel und Gretel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-26T21:00:00+01:00",
-          "sold_out": true,
-          "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-27T17:00:00+01:00",
           "sold_out": true,
@@ -2429,7 +2273,7 @@
         },
         {
           "start": "2026-12-30T19:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
           "subtitle": "Nur für Erwachsene"
         },
@@ -2930,7 +2774,7 @@
     {
       "title": "Christmas Carol - Gastspiel",
       "guid": "1ba7936716d148ae",
-      "first": "2026-12-26T21:15:00+01:00",
+      "first": "2026-12-27T17:30:00+01:00",
       "subtitles": [
         "Sprache - Englisch Für Kinder und Familien",
         "Sprache - Englisch Nur für Erwachsene"
@@ -2941,14 +2785,8 @@
       "english": true,
       "description": "",
       "titles": [],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/369377007",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1078033392",
       "dates": [
-        {
-          "start": "2026-12-26T21:15:00+01:00",
-          "sold_out": false,
-          "title": "Christmas Carol - Gastspiel",
-          "subtitle": "Sprache - Englisch Nur für Erwachsene"
-        },
         {
           "start": "2026-12-27T17:30:00+01:00",
           "sold_out": false,
