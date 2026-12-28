@@ -1,91 +1,7 @@
 {
-  "generated": "2026-12-27T23:26:48.323868+01:00",
+  "generated": "2026-12-28T23:40:19.172215+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "e22b5941225c132c@monbijou-feeds",
-      "start": "2026-12-28T16:00:00+01:00",
-      "title": "Schneewittchen für Kinder & Hase und Igel",
-      "subtitle": "",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "70cfd35ecce8ac28@monbijou-feeds",
-      "start": "2026-12-28T17:00:00+01:00",
-      "title": "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "18b43de03c6aa2bb@monbijou-feeds",
-      "start": "2026-12-28T17:30:00+01:00",
-      "title": "Von dem Machandelboom & Der Froschkönig",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-363513026",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "597a69f50945c9c7@monbijou-feeds",
-      "start": "2026-12-28T19:00:00+01:00",
-      "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "8d6beb4e68396770@monbijou-feeds",
-      "start": "2026-12-28T19:30:00+01:00",
-      "title": "Der Froschkönig & Von dem Machandelboom",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1025351595",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "2263fa5076a00ca2@monbijou-feeds",
-      "start": "2026-12-28T21:00:00+01:00",
-      "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-288971306",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "85220a55d96cb758@monbijou-feeds",
       "start": "2026-12-29T16:00:00+01:00",
@@ -120,9 +36,9 @@
       "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/947967916",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
@@ -400,9 +316,9 @@
       "title": "Hase und Igel & Tapfere Schneiderlein",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1436770964",
+      "ticket_url": "https://monbijou.billeto.net/",
       "info_url": "",
-      "sold_out": false,
+      "sold_out": true,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -563,6 +479,20 @@
       "description": ""
     },
     {
+      "uid": "376f982e90eec4e3@monbijou-feeds",
+      "start": "2027-01-06T15:30:00+01:00",
+      "title": "Schneewittchen für Kinder & Hase und Igel",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-847115225",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "7c014b1b8a6949ec@monbijou-feeds",
       "start": "2027-01-06T17:00:00+01:00",
       "title": "Rumpelstilzchen & Ayşenbrödel",
@@ -633,6 +563,20 @@
       "description": ""
     },
     {
+      "uid": "eb4ad0c6e33dec93@monbijou-feeds",
+      "start": "2027-01-07T16:00:00+01:00",
+      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1345025954",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "d9cbebdd2d11359b@monbijou-feeds",
       "start": "2027-01-07T17:30:00+01:00",
       "title": "Die Bremer Stadtmusikanten & Blaubart",
@@ -672,6 +616,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "750b45a75c079914@monbijou-feeds",
+      "start": "2027-01-08T14:00:00+01:00",
+      "title": "Frau Holle für Kinder & Die Schneekönigen",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1165707249",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -927,6 +885,20 @@
       "description": ""
     },
     {
+      "uid": "095b0086a19d1d84@monbijou-feeds",
+      "start": "2027-01-12T17:00:00+01:00",
+      "title": "Schneewittchen für Kinder & Hase und Igel",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1504539391",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "ef10d0c9954ddf04@monbijou-feeds",
       "start": "2027-01-12T17:30:00+01:00",
       "title": "Fischer un sin Fru & Hänsel und Gretel",
@@ -966,6 +938,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "be9309e71ed721e7@monbijou-feeds",
+      "start": "2027-01-13T16:00:00+01:00",
+      "title": "Frau Holle für Kinder & Die Schneekönigen",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/2003921210",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -1025,6 +1011,20 @@
       "description": ""
     },
     {
+      "uid": "febac6004f7336ef@monbijou-feeds",
+      "start": "2027-01-14T17:00:00+01:00",
+      "title": "Tapfere Schneiderlein & Hase und Igel",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-985297123",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "f4f2d7bc02f9c71e@monbijou-feeds",
       "start": "2027-01-14T17:30:00+01:00",
       "title": "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
@@ -1064,6 +1064,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "2be0d8cbd4db5c46@monbijou-feeds",
+      "start": "2027-01-15T15:30:00+01:00",
+      "title": "Tapfere Schneiderlein & Hase und Igel",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/564273403",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -1221,6 +1235,34 @@
       "description": ""
     },
     {
+      "uid": "4620b3b408d301ed@monbijou-feeds",
+      "start": "2027-01-17T14:00:00+01:00",
+      "title": "Hase und Igel & Schneewittchen für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1233659329",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
+      "uid": "72d2f986f3ab0a5b@monbijou-feeds",
+      "start": "2027-01-17T15:30:00+01:00",
+      "title": "Schneewittchen für Kinder & Hase und Igel",
+      "subtitle": "",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/308362219",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "ebfe1b1bc1082a07@monbijou-feeds",
       "start": "2027-01-17T17:00:00+01:00",
       "title": "Ayşenbrödel & Rumpelstilzchen",
@@ -1333,6 +1375,20 @@
       "description": ""
     },
     {
+      "uid": "767ab41eb0db12a3@monbijou-feeds",
+      "start": "2027-01-20T16:00:00+01:00",
+      "title": "Die Schneekönigin & Frau Holle für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-890338378",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "cf4ca28e328ed6d2@monbijou-feeds",
       "start": "2027-01-20T17:30:00+01:00",
       "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
@@ -1389,6 +1445,20 @@
       "description": ""
     },
     {
+      "uid": "4eb7cb2f1fb6c4bd@monbijou-feeds",
+      "start": "2027-01-21T16:00:00+01:00",
+      "title": "Die Schneekönigin & Frau Holle für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-431845240",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "c44931c36289157b@monbijou-feeds",
       "start": "2027-01-21T17:30:00+01:00",
       "title": "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
@@ -1442,6 +1512,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "b1ceab71959a5d07@monbijou-feeds",
+      "start": "2027-01-22T17:00:00+01:00",
+      "title": "Tapfere Schneiderlein & Hase und Igel",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1122990423",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -1627,6 +1711,20 @@
       "description": ""
     },
     {
+      "uid": "bfb67e7a3bc98c5d@monbijou-feeds",
+      "start": "2027-01-29T17:30:00+01:00",
+      "title": "Frau Holle für Kinder & Die Schneekönigen",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/345190636",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "f97dba1b1a05ce58@monbijou-feeds",
       "start": "2027-01-29T19:00:00+01:00",
       "title": "Brüderchen und Schwesterchen & Frau Holle",
@@ -1652,6 +1750,20 @@
       "english": false,
       "audience": "erwachsene",
       "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "b6032d2cffc8fdfa@monbijou-feeds",
+      "start": "2027-01-30T16:00:00+01:00",
+      "title": "Frau Holle für Kinder & Die Schneekönigen",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/465848361",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -1739,6 +1851,76 @@
       "description": ""
     },
     {
+      "uid": "12e2afb95e6f88c3@monbijou-feeds",
+      "start": "2027-02-02T16:00:00+01:00",
+      "title": "Die Schneekönigin & Frau Holle für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-641758409",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
+      "uid": "37863cb14795e72b@monbijou-feeds",
+      "start": "2027-02-02T17:30:00+01:00",
+      "title": "Frau Holle für Kinder & Die Schneekönigen",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-639543192",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
+      "uid": "09b2f2d157aa1a4b@monbijou-feeds",
+      "start": "2027-02-03T15:30:00+01:00",
+      "title": "Schneewittchen für Kinder & Hase und Igel",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-300587042",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "2e743c070888ff48@monbijou-feeds",
+      "start": "2027-02-03T17:00:00+01:00",
+      "title": "Hase und Igel & Schneewittchen für Kinder",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-212855484",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
+      "uid": "13b0ce7d0ae040ea@monbijou-feeds",
+      "start": "2027-02-04T17:30:00+01:00",
+      "title": "Frau Holle für Kinder & Die Schneekönigen",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-478747263",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
       "uid": "a3102e810d875347@monbijou-feeds",
       "start": "2027-02-04T19:00:00+01:00",
       "title": "Knack den Fall !",
@@ -1751,6 +1933,34 @@
       "audience": "sonstige",
       "series": "Knack den Fall !",
       "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!"
+    },
+    {
+      "uid": "f67e808ff4cd8302@monbijou-feeds",
+      "start": "2027-02-05T17:00:00+01:00",
+      "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1907564204",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "ef09c887ba02bab5@monbijou-feeds",
+      "start": "2027-02-05T17:30:00+01:00",
+      "title": "Rotkäppchen & Fischer un sin Fru",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1872771332",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
     },
     {
       "uid": "27e2d5201109c701@monbijou-feeds",
@@ -1767,6 +1977,48 @@
       "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!"
     },
     {
+      "uid": "6637b8f7282d3625@monbijou-feeds",
+      "start": "2027-02-05T19:30:00+01:00",
+      "title": "Ayşenbrödel & Schneewittchen für Erwachsene",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1701589148",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "b0a74be1b9056a04@monbijou-feeds",
+      "start": "2027-02-06T16:00:00+01:00",
+      "title": "Hase und Igel & Tapfere Schneiderlein",
+      "subtitle": "Für Kinder und Familien",
+      "venue": "Jacobhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/898493738",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
+      "description": ""
+    },
+    {
+      "uid": "f9646a961351f1b7@monbijou-feeds",
+      "start": "2027-02-06T17:30:00+01:00",
+      "title": "Die Bremer Stadtmusikanten & Frau Holle",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/630201205",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
       "uid": "9849cb54807afb94@monbijou-feeds",
       "start": "2027-02-06T19:00:00+01:00",
       "title": "Knack den Fall !",
@@ -1779,6 +2031,34 @@
       "audience": "sonstige",
       "series": "Knack den Fall !",
       "description": "Detektive aufgepasst! Mit „Knack den Fall!“ ein spektakuläres Krimi-Event! 6 fesselnde SprecherInnen und eine spritzige Moderatorin fordern euch heraus, das Verbrechen aufzuklären. Sie lesen, ihr löst den Fall und gewinnt vielleicht den Preis „Der Goldene Riecher“. Sichert euch jetzt eure limitierten Tickets!"
+    },
+    {
+      "uid": "4373d48bfbe7da63@monbijou-feeds",
+      "start": "2027-02-06T19:30:00+01:00",
+      "title": "Frau Holle & Die Bremer Stadtmusikanten",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/503671507",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
+    },
+    {
+      "uid": "a82e6c78ec5d645c@monbijou-feeds",
+      "start": "2027-02-07T17:30:00+01:00",
+      "title": "Frau Holle & Fischer un sin Fru",
+      "subtitle": "Nur für Erwachsene",
+      "venue": "Wilhelmhütte",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1279190836",
+      "info_url": "",
+      "sold_out": false,
+      "english": false,
+      "audience": "erwachsene",
+      "series": "Märchen für Erwachsene",
+      "description": ""
     },
     {
       "uid": "a71509de95065bbc@monbijou-feeds",
@@ -1855,7 +2135,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-28T16:00:00+01:00",
+      "first": "2026-12-29T16:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -1868,11 +2148,13 @@
       "titles": [
         "Der gestiefelte Kater & Fischer un sin Fru",
         "Der gestiefelte Kater & Hase und Igel",
+        "Die Schneekönigin & Frau Holle für Kinder",
         "Fischer un sin Fru & Hase und Igel",
         "Fischer un sin Fru & Hänsel und Gretel",
         "Frau Holle für Kinder & Der Schneekönigen",
         "Frau Holle für Kinder & Die Schneekönigen",
         "Hase und Igel & Der gestiefelte Kater",
+        "Hase und Igel & Schneewittchen für Kinder",
         "Hase und Igel & Tapfere Schneiderlein",
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
         "Schneewittchen für Kinder & Hase und Igel",
@@ -1880,12 +2162,6 @@
       ],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1704006026",
       "dates": [
-        {
-          "start": "2026-12-28T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
-          "subtitle": ""
-        },
         {
           "start": "2026-12-29T16:00:00+01:00",
           "sold_out": true,
@@ -1918,8 +2194,26 @@
         },
         {
           "start": "2027-01-03T15:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Hase und Igel & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-06T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-07T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-08T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
           "subtitle": "Für Kinder und Familien"
         },
         {
@@ -1947,6 +2241,30 @@
           "subtitle": "Für Kinder und Familien"
         },
         {
+          "start": "2027-01-12T17:00:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-13T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-14T17:00:00+01:00",
+          "sold_out": false,
+          "title": "Tapfere Schneiderlein & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-15T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Tapfere Schneiderlein & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
           "start": "2027-01-15T16:00:00+01:00",
           "sold_out": false,
           "title": "Frau Holle für Kinder & Die Schneekönigen",
@@ -1957,13 +2275,85 @@
           "sold_out": false,
           "title": "Fischer un sin Fru & Hase und Igel",
           "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-17T14:00:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-17T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": ""
+        },
+        {
+          "start": "2027-01-20T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-21T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-22T17:00:00+01:00",
+          "sold_out": false,
+          "title": "Tapfere Schneiderlein & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-29T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-01-30T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-02-02T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Die Schneekönigin & Frau Holle für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-02-02T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-02-03T17:00:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Schneewittchen für Kinder",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-02-04T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle für Kinder & Die Schneekönigen",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
+          "start": "2027-02-06T16:00:00+01:00",
+          "sold_out": false,
+          "title": "Hase und Igel & Tapfere Schneiderlein",
+          "subtitle": "Für Kinder und Familien"
         }
       ]
     },
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-28T17:00:00+01:00",
+      "first": "2026-12-29T17:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -1975,6 +2365,7 @@
       "description": "",
       "titles": [
         "Ayşenbrödel & Rumpelstilzchen",
+        "Ayşenbrödel & Schneewittchen für Erwachsene",
         "Ayşenbrödel & Tapfere Schneiderlein",
         "Blaubart & Die Bremer Stadtmusikanten",
         "Brüderchen und Schwesterchen & Frau Holle",
@@ -1984,17 +2375,18 @@
         "Der Froschkönig & Die Bremer Stadtmusikanten",
         "Der Froschkönig & Frau Holle",
         "Der Froschkönig & Hänsel und Gretel",
-        "Der Froschkönig & Von dem Machandelboom",
         "Der Wolf und die 7 Geißlein & Schneewittchen für Erwachsene",
         "Der Wolf und die 7 Geißlein & Tapfere Schneiderlein",
         "Die Bremer Stadtmusikanten & Blaubart",
         "Die Bremer Stadtmusikanten & Der Froschkönig",
+        "Die Bremer Stadtmusikanten & Frau Holle",
         "Die Bremer Stadtmusikanten & Kaiser Trojan hat Ziegenohren",
         "Fischer un sin Fru & Hänsel und Gretel",
         "Fischer un sin Fru & Kaiser Trojan hat Ziegenohren",
         "Frau Holle & Brüderchen und Schwesterchen",
         "Frau Holle & Der Froschkönig",
         "Frau Holle & Die Bremer Stadtmusikanten",
+        "Frau Holle & Fischer un sin Fru",
         "Frau Holle & Tapfere Schneiderlein",
         "Frau Holle & Von dem Machandelboom",
         "Hänsel und Gretel & Der Froschkönig",
@@ -2007,53 +2399,24 @@
         "Kaiser Trojan hat Ziegenohren / Fischer un sin Fru",
         "Kaiser Trojan hat Ziegenöhren & Der Froschkönig",
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
+        "Rotkäppchen & Fischer un sin Fru",
         "Rumpelstilzchen & Ayşenbrödel",
         "Rumpelstilzchen & Rotkäppchen",
         "Rumpelstilzchen & Tapfere Schneiderlein",
         "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
         "Schneewittchen für Erwachsene & Frau Holle",
         "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
+        "Schneewittchen für Kinder & Hase und Igel",
         "Tapfere Schneiderlein & Ayşenbrödel",
         "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
         "Tapfere Schneiderlein & Frau Holle",
         "Tapfere Schneiderlein & Rumpelstilzchen",
         "Tapfere Schneiderlein & Schneewittchen für Erwachsene",
         "Von dem Machandelboom & Blaubart",
-        "Von dem Machandelboom & Der Froschkönig",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-363513026",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1238824731",
       "dates": [
-        {
-          "start": "2026-12-28T17:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-28T17:30:00+01:00",
-          "sold_out": false,
-          "title": "Von dem Machandelboom & Der Froschkönig",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-28T19:00:00+01:00",
-          "sold_out": true,
-          "title": "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-28T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Der Froschkönig & Von dem Machandelboom",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-28T21:00:00+01:00",
-          "sold_out": false,
-          "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-29T17:00:00+01:00",
           "sold_out": false,
@@ -2062,7 +2425,7 @@
         },
         {
           "start": "2026-12-29T17:30:00+01:00",
-          "sold_out": false,
+          "sold_out": true,
           "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
           "subtitle": "Nur für Erwachsene"
         },
@@ -2598,6 +2961,48 @@
           "start": "2027-01-31T19:00:00+01:00",
           "sold_out": false,
           "title": "Die Bremer Stadtmusikanten & Blaubart",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-03T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-05T17:00:00+01:00",
+          "sold_out": false,
+          "title": "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-05T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Rotkäppchen & Fischer un sin Fru",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-05T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Ayşenbrödel & Schneewittchen für Erwachsene",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-06T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Die Bremer Stadtmusikanten & Frau Holle",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-06T19:30:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle & Die Bremer Stadtmusikanten",
+          "subtitle": "Nur für Erwachsene"
+        },
+        {
+          "start": "2027-02-07T17:30:00+01:00",
+          "sold_out": false,
+          "title": "Frau Holle & Fischer un sin Fru",
           "subtitle": "Nur für Erwachsene"
         }
       ]
