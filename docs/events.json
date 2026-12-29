@@ -1,91 +1,7 @@
 {
-  "generated": "2026-12-28T23:40:19.172215+01:00",
+  "generated": "2026-12-29T21:07:50.680291+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "85220a55d96cb758@monbijou-feeds",
-      "start": "2026-12-29T16:00:00+01:00",
-      "title": "Fischer un sin Fru & Hänsel und Gretel",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "aa1282178d8999b3@monbijou-feeds",
-      "start": "2026-12-29T17:00:00+01:00",
-      "title": "Tapfere Schneiderlein & Ayşenbrödel",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1238824731",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "7544bb9845ba64ea@monbijou-feeds",
-      "start": "2026-12-29T17:30:00+01:00",
-      "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "c585c903db72717a@monbijou-feeds",
-      "start": "2026-12-29T19:00:00+01:00",
-      "title": "Ayşenbrödel & Tapfere Schneiderlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-771080954",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "127b43c83b75fa1b@monbijou-feeds",
-      "start": "2026-12-29T19:30:00+01:00",
-      "title": "Die Bremer Stadtmusikanten & Blaubart",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1208927569",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "30e797eb2edeadf2@monbijou-feeds",
-      "start": "2026-12-29T21:00:00+01:00",
-      "title": "Tapfere Schneiderlein & Rumpelstilzchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-411189526",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "e32f8ce20d414071@monbijou-feeds",
       "start": "2026-12-30T16:00:00+01:00",
@@ -199,9 +115,9 @@
       "description": ""
     },
     {
-      "uid": "35ba94ad2305f34d@monbijou-feeds",
+      "uid": "4655d55e9831a364@monbijou-feeds",
       "start": "2026-12-31T17:30:00+01:00",
-      "title": "Frau Holle & Die Bremer Stadtmusikanten",
+      "title": "Blaubart & Die Bremer Stadtmusikanten",
       "subtitle": "Nur für Erwachsene",
       "venue": "Wilhelmhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/39916081",
@@ -2135,7 +2051,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-29T16:00:00+01:00",
+      "first": "2026-12-30T16:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -2162,12 +2078,6 @@
       ],
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1704006026",
       "dates": [
-        {
-          "start": "2026-12-29T16:00:00+01:00",
-          "sold_out": true,
-          "title": "Fischer un sin Fru & Hänsel und Gretel",
-          "subtitle": "Für Kinder und Familien"
-        },
         {
           "start": "2026-12-30T16:00:00+01:00",
           "sold_out": true,
@@ -2353,7 +2263,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-29T17:00:00+01:00",
+      "first": "2026-12-30T17:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -2366,7 +2276,6 @@
       "titles": [
         "Ayşenbrödel & Rumpelstilzchen",
         "Ayşenbrödel & Schneewittchen für Erwachsene",
-        "Ayşenbrödel & Tapfere Schneiderlein",
         "Blaubart & Die Bremer Stadtmusikanten",
         "Brüderchen und Schwesterchen & Frau Holle",
         "Brüderchen und Schwesterchen & Schneewittchen für Erwachsene",
@@ -2407,7 +2316,6 @@
         "Schneewittchen für Erwachsene & Frau Holle",
         "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
         "Schneewittchen für Kinder & Hase und Igel",
-        "Tapfere Schneiderlein & Ayşenbrödel",
         "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
         "Tapfere Schneiderlein & Frau Holle",
         "Tapfere Schneiderlein & Rumpelstilzchen",
@@ -2415,38 +2323,8 @@
         "Von dem Machandelboom & Blaubart",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1238824731",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/2125675832",
       "dates": [
-        {
-          "start": "2026-12-29T17:00:00+01:00",
-          "sold_out": false,
-          "title": "Tapfere Schneiderlein & Ayşenbrödel",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-29T17:30:00+01:00",
-          "sold_out": true,
-          "title": "Der Froschkönig & Die Bremer Stadtmusikanten",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-29T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Ayşenbrödel & Tapfere Schneiderlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-29T19:30:00+01:00",
-          "sold_out": false,
-          "title": "Die Bremer Stadtmusikanten & Blaubart",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-29T21:00:00+01:00",
-          "sold_out": false,
-          "title": "Tapfere Schneiderlein & Rumpelstilzchen",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2026-12-30T17:00:00+01:00",
           "sold_out": false,
@@ -2486,7 +2364,7 @@
         {
           "start": "2026-12-31T17:30:00+01:00",
           "sold_out": false,
-          "title": "Frau Holle & Die Bremer Stadtmusikanten",
+          "title": "Blaubart & Die Bremer Stadtmusikanten",
           "subtitle": "Nur für Erwachsene"
         },
         {
