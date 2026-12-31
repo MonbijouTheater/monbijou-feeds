@@ -1,63 +1,7 @@
 {
-  "generated": "2026-12-31T07:46:16.353204+01:00",
+  "generated": "2026-12-31T20:58:09.466685+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
-    {
-      "uid": "1fd640f98f01ffea@monbijou-feeds",
-      "start": "2026-12-31T15:30:00+01:00",
-      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-      "subtitle": "Für Kinder und Familien",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
-      "info_url": "",
-      "sold_out": true,
-      "english": false,
-      "audience": "familie",
-      "series": "Märchen für Kinder & Familien",
-      "description": ""
-    },
-    {
-      "uid": "64f2138a77a777f3@monbijou-feeds",
-      "start": "2026-12-31T17:00:00+01:00",
-      "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1221759472",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "4655d55e9831a364@monbijou-feeds",
-      "start": "2026-12-31T17:30:00+01:00",
-      "title": "Blaubart & Die Bremer Stadtmusikanten",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Wilhelmhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/39916081",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
-    {
-      "uid": "9521426837a486db@monbijou-feeds",
-      "start": "2026-12-31T19:00:00+01:00",
-      "title": "Rumpelstilzchen & Rotkäppchen",
-      "subtitle": "Nur für Erwachsene",
-      "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/817857838",
-      "info_url": "",
-      "sold_out": false,
-      "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
-      "description": ""
-    },
     {
       "uid": "9b11d4ce17e6e972@monbijou-feeds",
       "start": "2027-01-02T14:00:00+01:00",
@@ -148,9 +92,9 @@
       "title": "Tapfere Schneiderlein & Hase und Igel",
       "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
-      "ticket_url": "https://monbijou.billeto.net/",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1704006026",
       "info_url": "",
-      "sold_out": true,
+      "sold_out": false,
       "english": false,
       "audience": "familie",
       "series": "Märchen für Kinder & Familien",
@@ -1981,7 +1925,7 @@
     {
       "title": "Märchen für Kinder & Familien",
       "guid": "3121280d99efaf0a",
-      "first": "2026-12-31T15:30:00+01:00",
+      "first": "2027-01-02T14:00:00+01:00",
       "subtitles": [
         "Für Kinder und Familien"
       ],
@@ -2008,12 +1952,6 @@
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/1885965062",
       "dates": [
         {
-          "start": "2026-12-31T15:30:00+01:00",
-          "sold_out": true,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Für Kinder und Familien"
-        },
-        {
           "start": "2027-01-02T14:00:00+01:00",
           "sold_out": true,
           "title": "Der gestiefelte Kater & Hase und Igel",
@@ -2027,7 +1965,7 @@
         },
         {
           "start": "2027-01-03T14:00:00+01:00",
-          "sold_out": true,
+          "sold_out": false,
           "title": "Tapfere Schneiderlein & Hase und Igel",
           "subtitle": "Für Kinder und Familien"
         },
@@ -2192,7 +2130,7 @@
     {
       "title": "Märchen für Erwachsene",
       "guid": "c0db31bfd1fa43b9",
-      "first": "2026-12-31T17:00:00+01:00",
+      "first": "2027-01-02T16:00:00+01:00",
       "subtitles": [
         "Nur für Erwachsene"
       ],
@@ -2236,7 +2174,6 @@
         "Rotkäppchen & Der Wolf und die 7 Geißlein",
         "Rotkäppchen & Fischer un sin Fru",
         "Rumpelstilzchen & Ayşenbrödel",
-        "Rumpelstilzchen & Rotkäppchen",
         "Rumpelstilzchen & Tapfere Schneiderlein",
         "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
         "Schneewittchen für Erwachsene & Frau Holle",
@@ -2249,26 +2186,8 @@
         "Von dem Machandelboom & Blaubart",
         "Von dem Machandelboom & Frau Holle"
       ],
-      "ticket_url": "https://monbijou.billeto.net/basket/event/43/1221759472",
+      "ticket_url": "https://monbijou.billeto.net/basket/event/43/-1313268085",
       "dates": [
-        {
-          "start": "2026-12-31T17:00:00+01:00",
-          "sold_out": false,
-          "title": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-31T17:30:00+01:00",
-          "sold_out": false,
-          "title": "Blaubart & Die Bremer Stadtmusikanten",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2026-12-31T19:00:00+01:00",
-          "sold_out": false,
-          "title": "Rumpelstilzchen & Rotkäppchen",
-          "subtitle": "Nur für Erwachsene"
-        },
         {
           "start": "2027-01-02T16:00:00+01:00",
           "sold_out": false,
