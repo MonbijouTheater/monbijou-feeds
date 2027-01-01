@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T20:58:09.466685+01:00",
+  "generated": "2027-01-01T21:00:36.374476+01:00",
   "source": "https://monbijou.billeto.net",
   "events": [
     {
@@ -1672,14 +1672,14 @@
       "uid": "09b2f2d157aa1a4b@monbijou-feeds",
       "start": "2027-02-03T15:30:00+01:00",
       "title": "Schneewittchen für Kinder & Hase und Igel",
-      "subtitle": "Nur für Erwachsene",
+      "subtitle": "Für Kinder und Familien",
       "venue": "Jacobhütte",
       "ticket_url": "https://monbijou.billeto.net/basket/event/43/-300587042",
       "info_url": "",
       "sold_out": false,
       "english": false,
-      "audience": "erwachsene",
-      "series": "Märchen für Erwachsene",
+      "audience": "familie",
+      "series": "Märchen für Kinder & Familien",
       "description": ""
     },
     {
@@ -2108,6 +2108,12 @@
           "subtitle": "Für Kinder und Familien"
         },
         {
+          "start": "2027-02-03T15:30:00+01:00",
+          "sold_out": false,
+          "title": "Schneewittchen für Kinder & Hase und Igel",
+          "subtitle": "Für Kinder und Familien"
+        },
+        {
           "start": "2027-02-03T17:00:00+01:00",
           "sold_out": false,
           "title": "Hase und Igel & Schneewittchen für Kinder",
@@ -2178,7 +2184,6 @@
         "Schneewittchen für Erwachsene & Brüderchen und Schwesterchen",
         "Schneewittchen für Erwachsene & Frau Holle",
         "Schneewittchen für Erwachsene & Tapfere Schneiderlein",
-        "Schneewittchen für Kinder & Hase und Igel",
         "Tapfere Schneiderlein & Der Wolf und die 7 Geißlein",
         "Tapfere Schneiderlein & Frau Holle",
         "Tapfere Schneiderlein & Rumpelstilzchen",
@@ -2654,12 +2659,6 @@
           "start": "2027-01-31T19:00:00+01:00",
           "sold_out": false,
           "title": "Die Bremer Stadtmusikanten & Blaubart",
-          "subtitle": "Nur für Erwachsene"
-        },
-        {
-          "start": "2027-02-03T15:30:00+01:00",
-          "sold_out": false,
-          "title": "Schneewittchen für Kinder & Hase und Igel",
           "subtitle": "Nur für Erwachsene"
         },
         {
